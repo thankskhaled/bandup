@@ -29,6 +29,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .page{padding:36px 0 64px}
 .instr{font-size:14px;color:var(--mute);margin-bottom:6px}
 [hidden]{display:none!important}
+@supports (color:light-dark(#000,#fff)){:root{--okbg:light-dark(#e8f7ee,#14332a);--badbg:light-dark(#fdeeea,#3a1d18);--markbg:light-dark(#ffe1db,#5a2a22)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -247,7 +248,7 @@ textarea{width:100%;min-height:300px;border:1.5px solid var(--line);border-radiu
 details{margin-top:12px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .report{margin-top:18px}
 .marked{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;direction:ltr;font-family:Inter;line-height:1.9;white-space:pre-wrap}
-.marked mark{background:#ffe1db;color:inherit;border-bottom:2px solid var(--coral);border-radius:3px;padding:0 2px}
+.marked mark{background:var(--markbg,#ffe1db);color:inherit;border-bottom:2px solid var(--coral);border-radius:3px;padding:0 2px}
 .marked mark sup{font-size:11px;color:var(--coral);font-weight:700;margin-left:2px}
 .iss{display:grid;gap:8px;margin-top:12px}
 .iss div{background:var(--soft);border-radius:10px;padding:10px 14px}
@@ -721,7 +722,7 @@ document.addEventListener("click",e=>{
 document.addEventListener("input",e=>{if(e.target.id==="seek"){const id=e.target.closest(".player").dataset.id;loadAudio(id);AUD.currentTime=+e.target.value;return}if(e.target.id==="gapIn"&&T){const id=T.items[T.i];T.ans[id]=e.target.value;
   const u=$("unc");if(u)u.textContent="أسئلة بدون إجابة: "+T.items.filter(x=>!answered(x)).length;
   const g=document.querySelector(`[data-g="${T.i}"]`);if(g&&T.mode==="mock")g.classList.toggle("a",answered(id))}});
-document.addEventListener("keydown",e=>{if(e.target.id==="gapIn"&&e.key==="Enter"&&T){const id=T.items[T.i];if(T.mode==="practice"&&answered(id)){check(id);renderTest()}else if(T.i<T.items.length-1)go(T.i+1)}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("demo")){startRun(e.target.dataset.run);return}if(e.target.id==="gapIn"&&e.key==="Enter"&&T){const id=T.items[T.i];if(T.mode==="practice"&&answered(id)){check(id);renderTest()}else if(T.i<T.items.length-1)go(T.i+1)}});
 
 /* ================= weakness page ================= */
 function renderWeak(){
