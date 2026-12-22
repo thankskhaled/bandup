@@ -8,7 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1513);--soft:light-dark(#f2f7f1,#13211e);--ink:light-dark(#10201c,#e7efe9);--mute:light-dark(#4d5f5a,#a3b5af);--line:light-dark(#d8e3dd,#26403a);--deep:#00463c;--acc:light-dark(#00463c,#e6f5c8);--lime:#e6f5c8;--coral:#ff6f59;--ok:light-dark(#0b7a4f,#59d39a);--bad:light-dark(#c8402d,#ff8a76);--card:light-dark(#ffffff,#10201c);--sel:light-dark(#eef6f1,#1a3530)}
+:root{--bg:#ffffff;--soft:#f2f7f1;--ink:#10201c;--mute:#4d5f5a;--line:#d8e3dd;--deep:#00463c;--acc:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--ok:#0b7a4f;--bad:#c8402d;--card:#ffffff;--sel:#eef6f1}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1513);--soft:light-dark(#f2f7f1,#13211e);--ink:light-dark(#10201c,#e7efe9);--mute:light-dark(#4d5f5a,#a3b5af);--line:light-dark(#d8e3dd,#26403a);--deep:#00463c;--acc:light-dark(#00463c,#e6f5c8);--lime:#e6f5c8;--coral:#ff6f59;--ok:light-dark(#0b7a4f,#59d39a);--bad:light-dark(#c8402d,#ff8a76);--card:light-dark(#ffffff,#10201c);--sel:light-dark(#eef6f1,#1a3530)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic","Inter",system-ui,sans-serif;overflow-x:clip}
@@ -96,14 +97,15 @@ footer{background:var(--deep);color:#cfe5dc;padding:28px 0;font-size:14px}
       </div>
       <div class="stats" id="homeStats"></div>
     </div>
-    <div class="demo" aria-hidden="true">
+    <div class="demo" data-run="t1|practice|reading" role="button" tabindex="0" aria-label="جرّب سؤالاً من اختبار حقيقي" style="cursor:pointer">
       <div class="top"><span>نمط التدريب · تصحيح فوري</span><span class="clock">Q7</span></div>
       <div class="dots"><i class="a">1</i><i class="a">2</i><i class="a">3</i><i class="a">4</i><i class="a">5</i><i class="a">6</i><i class="c">7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i></div>
       <div class="q">Glassblowing was definitely invented in Rome.</div>
       <div class="o">True</div>
       <div class="o s">False ✓</div>
       <div class="o">Not Given</div>
-      <div class="fb">النص يقول "probably along the eastern coast of the Mediterranean"، أي ليس في روما. كلمة definitely في السؤال فخ.</div>
+      <div class="fb" style="margin-bottom:10px">النص يقول "probably along the eastern coast of the Mediterranean"، أي ليس في روما. كلمة definitely في السؤال فخ.</div>
+      <div style="background:#00463c;color:#fff;text-align:center;border-radius:10px;padding:10px;font-weight:700">اضغط هنا وجرّب أسئلة حقيقية ←</div>
     </div>
   </div></div>
 
@@ -172,7 +174,7 @@ footer{background:var(--deep);color:#cfe5dc;padding:28px 0;font-size:14px}
 .qtitle{font:700 clamp(19px,3vw,23px)/1.4 "Inter Tight",Inter,sans-serif;margin:8px 0 12px}
 .opt{display:block;width:100%;text-align:left;direction:ltr;margin-top:9px;padding:12px 16px;border-width:1.5px;font-family:Inter}
 .opt.sel{border-color:var(--deep);background:var(--sel);font-weight:600}
-.opt.right{border-color:var(--ok);background:light-dark(#e8f7ee,#14332a);font-weight:600}.opt.wrong{border-color:var(--bad);background:light-dark(#fdeeea,#3a1d18)}
+.opt.right{border-color:var(--ok);background:var(--okbg,#e8f7ee);font-weight:600}.opt.wrong{border-color:var(--bad);background:var(--badbg,#fdeeea)}
 .gaprow{display:flex;gap:8px;flex-wrap:wrap}
 .gap{flex:1;max-width:360px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);direction:ltr}
 .foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px}
@@ -245,7 +247,7 @@ textarea{width:100%;min-height:300px;border:1.5px solid var(--line);border-radiu
 details{margin-top:12px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .report{margin-top:18px}
 .marked{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;direction:ltr;font-family:Inter;line-height:1.9;white-space:pre-wrap}
-.marked mark{background:light-dark(#ffe1db,#5a2a22);color:inherit;border-bottom:2px solid var(--coral);border-radius:3px;padding:0 2px}
+.marked mark{background:#ffe1db;color:inherit;border-bottom:2px solid var(--coral);border-radius:3px;padding:0 2px}
 .marked mark sup{font-size:11px;color:var(--coral);font-weight:700;margin-left:2px}
 .iss{display:grid;gap:8px;margin-top:12px}
 .iss div{background:var(--soft);border-radius:10px;padding:10px 14px}
