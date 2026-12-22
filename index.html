@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باند أب — تدريب IELTS</title>
+<meta name="claude:search" content="موقع تدريب على اختبار IELTS بالعربية: مكتبة اختبارات أكاديمية بنمط تدريب حر ونمط محاكاة رسمية بمؤقت، أسئلة قراءة واستماع تتغير عشوائياً بأنواع الاختبار الحقيقي، تحليل نقاط الضعف حسب نوع السؤال، مصحح كتابة يكشف الأخطاء الشائعة، وتدريب تحدث ومفردات. واجهة خضراء داكنة بلمسات ليمونية ومرجانية تشبه منصات الاختبارات التجريبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1513);--soft:light-dark(#f2f7f1,#13211e);--ink:light-dark(#10201c,#e7efe9);--mute:light-dark(#4d5f5a,#a3b5af);--line:light-dark(#d8e3dd,#26403a);--deep:#00463c;--acc:light-dark(#00463c,#e6f5c8);--lime:#e6f5c8;--coral:#ff6f59;--ok:light-dark(#0b7a4f,#59d39a);--bad:light-dark(#c8402d,#ff8a76);--card:light-dark(#ffffff,#10201c);--sel:light-dark(#eef6f1,#1a3530)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic","Inter",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Arabic","Inter Tight",sans-serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:clamp(24px,4vw,34px)}h3{font-size:19px}
+.en{direction:ltr;text-align:left;font-family:"Inter",sans-serif;unicode-bidi:isolate}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button,input,textarea,select{font:inherit;font-size:16px}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.btn{background:var(--deep);color:#fff;border-color:var(--deep);font-weight:700}
+.btn.lime{background:var(--lime);color:var(--deep);border-color:var(--lime)}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.lead{color:var(--mute);max-width:46em}
+.page{padding:36px 0 64px}
+.instr{font-size:14px;color:var(--mute);margin-bottom:6px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:20}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+.logo{font:700 22px "Inter Tight",sans-serif;color:#fff;text-decoration:none;display:flex;align-items:center;gap:4px;direction:ltr}
+.logo b{background:var(--lime);color:var(--deep);border-radius:8px;padding:0 7px}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{color:#d9eee6;text-decoration:none;padding:10px 11px;border-radius:8px;white-space:nowrap;font-weight:500}
+nav a.on{background:rgba(230,245,200,.15);color:var(--lime)}
+@media(max-width:760px){header .wrap{padding-block:6px}nav{order:3;flex-basis:100%}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#home"><b>Band</b>Up</a>
+  <nav id="nav">
+    <a href="#home">الرئيسية</a>
+    <a href="#library">الاختبارات</a>
+    <a href="#weak">نقاط ضعفي</a>
+    <a href="#writing">الكتابة</a>
+    <a href="#speaking">المحادثة</a>
+    <a href="#vocab">المفردات</a>
+    <a href="#guide">دليل الاختبار</a>
+  </nav>
+</div></header>
+
+<!-- HOME -->
+<style>
+.hero{background:var(--deep);color:#fff;padding:44px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero p{color:#cfe5dc;font-size:17px;max-width:34em}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.stats{display:flex;gap:26px;margin-top:28px;flex-wrap:wrap}
+.stats div{font-size:14px;color:#cfe5dc}
+.stats b{display:block;font:700 30px "Inter Tight";color:var(--lime)}
+.demo{background:#fff;color:#10201c;border-radius:18px;padding:20px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.demo .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#4d5f5a}
+.demo .clock{background:#e6f5c8;color:#00463c;font:700 15px Inter;padding:4px 12px;border-radius:99px;direction:ltr}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;direction:ltr}
+.dots i{width:30px;height:30px;border-radius:8px;border:1.5px solid #d8e3dd;font:600 12px/27px Inter;text-align:center;font-style:normal}
+.dots i.a{background:#00463c;color:#fff;border-color:#00463c}.dots i.c{border-color:#ff6f59;color:#ff6f59}
+.demo .q{font:700 18px Inter;direction:ltr;text-align:left;margin:8px 0}
+.demo .o{border:1.5px solid #d8e3dd;border-radius:10px;padding:9px 12px;margin-top:7px;direction:ltr;text-align:left;font:15px Inter}
+.demo .o.s{border-color:#0b7a4f;background:#e8f7ee;font-weight:600}
+.demo .fb{margin-top:10px;border-right:4px solid #ff6f59;background:#f2f7f1;padding:8px 12px;border-radius:8px;font-size:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.band{padding:52px 0}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+.feat a{background:var(--soft);border-radius:16px;padding:22px;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:6px}
+.feat a b{font-size:19px}
+.feat a span{color:var(--mute)}
+.feat a em{font-style:normal;color:var(--acc);font-weight:700;margin-top:auto}
+footer{background:var(--deep);color:#cfe5dc;padding:28px 0;font-size:14px}
+</style>
+<main>
+<section data-view="home">
+  <div class="hero"><div class="wrap">
+    <div>
+      <h1>تدرّب على IELTS واعرف بالضبط وين تخسر درجاتك</h1>
+      <p>اختبارات أكاديمية بنفس أنواع أسئلة الاختبار الحقيقي، تتغير في كل محاولة. كل خطأ يُشرح بالعربي، ويحسب الموقع نقاط ضعفك حسب نوع السؤال ثم يدرّبك عليها.</p>
+      <div class="cta">
+        <a class="btn lime" href="#library" style="display:inline-flex;align-items:center;padding:8px 18px;border-radius:10px;text-decoration:none">تصفّح الاختبارات</a>
+        <button class="btn ghost" data-run="random|mock">اختبار عشوائي جديد</button>
+      </div>
+      <div class="stats" id="homeStats"></div>
+    </div>
+    <div class="demo" aria-hidden="true">
+      <div class="top"><span>نمط التدريب · تصحيح فوري</span><span class="clock">Q7</span></div>
+      <div class="dots"><i class="a">1</i><i class="a">2</i><i class="a">3</i><i class="a">4</i><i class="a">5</i><i class="a">6</i><i class="c">7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i></div>
+      <div class="q">Glassblowing was definitely invented in Rome.</div>
+      <div class="o">True</div>
+      <div class="o s">False ✓</div>
+      <div class="o">Not Given</div>
+      <div class="fb">النص يقول "probably along the eastern coast of the Mediterranean"، أي ليس في روما. كلمة definitely في السؤال فخ.</div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>كل ما تحتاجه قبل يوم الاختبار</h2>
+    <div class="feat">
+      <a href="#library"><b>مكتبة الاختبارات</b><span>اختبارات كاملة باستماع من 4 أجزاء وقراءة من 3 قطع، بنمط تدريب حر أو محاكاة رسمية بالوقت.</span><em>ابدأ ←</em></a>
+      <a href="#weak"><b>نقاط ضعفي</b><span>دقتك في كل نوع سؤال، وأخطاؤك الأخيرة مع التصحيح، وتدريب مخصص على الأنواع التي تخطئ فيها.</span><em>اعرض التحليل ←</em></a>
+      <a href="#writing"><b>مصحّح الكتابة</b><span>اكتب مقالك ويظهر لك الأخطاء الشائعة عند المتعلمين العرب مع التصحيح، ونقص البنية مثل غياب الـ Overview.</span><em>اكتب الآن ←</em></a>
+      <a href="#speaking"><b>المحادثة</b><span>محاكاة للمقابلة بأجزائها الثلاثة، بطاقة موضوع بمؤقت دقيقة تحضير ودقيقتين حديث، ومعايير التقييم.</span><em>تدرّب ←</em></a>
+    </div>
+  </div></div>
+</section>
+
+<!-- LIBRARY -->
+<style>
+.libhead{background:var(--deep);color:#fff;padding:34px 0 80px}
+.libhead p{color:#cfe5dc;margin:0}
+.lib{margin-top:-56px;display:grid;gap:14px}
+.test{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.test>button{width:100%;display:flex;justify-content:space-between;align-items:center;border:0;border-radius:0;padding:16px 20px;font-weight:700;font-size:17px;background:var(--soft)}
+.test .in{padding:6px 20px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.mode{border:1px solid var(--line);border-radius:12px;padding:16px}
+.mode h3{margin:0 0 2px}
+.mode p{margin:0 0 12px;color:var(--mute);font-size:15px}
+.mode .row{display:flex;flex-wrap:wrap;gap:8px}
+.cover{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:4px}
+.cover span{background:var(--soft);border-radius:99px;padding:2px 10px}
+@media(max-width:700px){.test .in{grid-template-columns:1fr}}
+</style>
+<section data-view="library" hidden>
+  <div class="libhead"><div class="wrap">
+    <h2>مكتبة اختبارات IELTS الأكاديمي</h2>
+    <p>نمط التدريب: بدون وقت، والتصحيح يظهر بعد كل سؤال. نمط المحاكاة: بوقت محسوب على عدد الأسئلة، الاستماع مرة واحدة فقط، والنتيجة في النهاية مثل يوم الاختبار.</p>
+  </div></div>
+  <div class="wrap"><div class="lib" id="lib"></div></div>
+</section>
+
+<!-- TEST -->
+<style>
+.testbg{background:var(--soft);padding:24px 0 60px;min-height:80vh}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;max-width:1000px;margin:0 auto}
+.thead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.timer{font:700 18px Inter;background:var(--lime);color:var(--deep);padding:6px 16px;border-radius:99px;direction:ltr}
+.timer.low{background:var(--coral);color:#fff}
+.grid{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0;direction:ltr}
+.grid button{width:40px;min-height:40px;padding:0;font:600 13px Inter;border-width:1.5px}
+.grid button.a{background:var(--deep);color:#fff;border-color:var(--deep)}
+.grid button.cur{outline:3px solid var(--coral);outline-offset:1px}
+.grid button.r{border-color:var(--ok);color:var(--ok)}.grid button.w{border-color:var(--bad);color:var(--bad)}
+.grid button.a.r{background:var(--ok);border-color:var(--ok);color:#fff}.grid button.a.w{background:var(--bad);border-color:var(--bad);color:#fff}
+.meta{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);flex-wrap:wrap;gap:6px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 18px;direction:ltr}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:99px;transition:width .3s}
+.passage{background:var(--soft);border-radius:12px;padding:16px 18px;max-height:360px;overflow:auto;line-height:1.75}
+.passage h4{margin:0 0 8px;font:700 17px Inter}
+.passage p{margin:0 0 10px}.passage p b{color:var(--coral)}
+.player{display:flex;align-items:center;gap:12px;background:var(--soft);border-radius:99px;padding:6px 8px 6px 16px;direction:ltr;margin:6px 0}
+.player button{border-radius:99px;width:44px;padding:0;background:var(--deep);color:#fff;border:0;flex:none}
+.player .track{flex:1;height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.player .track i{display:block;height:100%;width:0;background:var(--coral)}
+.player span{font:13px Inter;color:var(--mute);white-space:nowrap}
+.player input{flex:1;accent-color:#ff6f59;height:28px}
+.player .spd{width:auto;background:transparent;color:var(--ink);border:1px solid var(--line);padding:0 10px;font:600 13px Inter}
+.qtag{display:inline-block;font-size:13px;background:var(--lime);color:var(--deep);border-radius:99px;padding:2px 10px;margin-top:18px}
+.qtitle{font:700 clamp(19px,3vw,23px)/1.4 "Inter Tight",Inter,sans-serif;margin:8px 0 12px}
+.opt{display:block;width:100%;text-align:left;direction:ltr;margin-top:9px;padding:12px 16px;border-width:1.5px;font-family:Inter}
+.opt.sel{border-color:var(--deep);background:var(--sel);font-weight:600}
+.opt.right{border-color:var(--ok);background:light-dark(#e8f7ee,#14332a);font-weight:600}.opt.wrong{border-color:var(--bad);background:light-dark(#fdeeea,#3a1d18)}
+.gaprow{display:flex;gap:8px;flex-wrap:wrap}
+.gap{flex:1;max-width:360px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);direction:ltr}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px}
+.explain{margin-top:14px;border-inline-start:4px solid var(--coral);background:var(--soft);padding:12px 14px;border-radius:8px}
+.explain .v{font-weight:700;margin-bottom:4px}.explain .v.ok{color:var(--ok)}.explain .v.no{color:var(--bad)}
+.explain .tip{margin-top:8px;font-size:15px;color:var(--mute)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;z-index:50;padding:18px}
+.modal>div{background:var(--card);border-radius:16px;padding:22px;max-width:420px}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+.res{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.bigband{width:150px;height:150px;border-radius:50%;background:var(--deep);color:var(--lime);display:grid;place-items:center;text-align:center;font:700 52px/1 "Inter Tight"}
+.bigband small{display:block;font:500 13px "IBM Plex Sans Arabic";color:#cfe5dc;margin-top:4px}
+.rows{display:grid;gap:9px;margin-top:10px}
+.rows .r{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 60px;gap:10px;align-items:center;font-size:15px}
+.rows .r span{height:12px;background:var(--line);border-radius:99px;overflow:hidden;direction:ltr}
+.rows .r span i{display:block;height:100%;background:var(--ok)}
+.rows .r span i.mid{background:#e0a325}.rows .r span i.low{background:var(--bad)}
+.rows .r b:last-child{direction:ltr;text-align:left}
+@media(max-width:560px){.res{grid-template-columns:1fr;justify-items:center;text-align:center}.box{padding:16px}.rows .r{grid-template-columns:minmax(0,1fr) 54px}.rows .r span{grid-column:1/-1;grid-row:2}}
+</style>
+<section data-view="test" hidden>
+  <div class="testbg"><div class="wrap"><div class="box" id="testBox"></div></div></div>
+</section>
+
+<!-- WEAKNESS -->
+<style>
+.wk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:20px}
+.tcard{background:var(--soft);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.tcard h3{display:flex;justify-content:space-between;gap:10px;margin:0 0 6px}
+.tcard h3 b{direction:ltr;color:var(--bad)}
+.tcard ol{margin:6px 0 0;padding-inline-start:20px}
+.tcard li{margin-bottom:4px}
+.mist{border-bottom:1px solid var(--line);padding:12px 0}
+.mist .q{font-family:Inter;direction:ltr;text-align:left;font-weight:600}
+.mist .a{display:flex;gap:16px;flex-wrap:wrap;font-size:15px;margin:4px 0}
+.mist .a span:first-child{color:var(--bad)}.mist .a span:last-child{color:var(--ok)}
+.mist p{margin:0;color:var(--mute);font-size:15px}
+.empty{background:var(--soft);border-radius:14px;padding:24px}
+@media(max-width:860px){.wk{grid-template-columns:1fr}}
+</style>
+<section data-view="weak" hidden><div class="page"><div class="wrap">
+  <h2>نقاط ضعفي</h2>
+  <p class="lead">يتحدّث هذا التحليل تلقائياً بعد كل سؤال تجيب عليه في أي اختبار، وبعد كل فحص لمقال في الكتابة. محفوظ في هذا المتصفح فقط.</p>
+  <div id="weakBody"></div>
+</div></div></section>
+
+<!-- WRITING -->
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tabs button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.prompt{background:var(--deep);color:#fff;border-radius:16px;padding:20px}
+.prompt .en{font-size:17px;line-height:1.6}
+.fig{margin-top:14px;background:#fff;color:#10201c;border-radius:10px;padding:14px;direction:ltr;font:13px Inter}
+.fig .r{display:grid;grid-template-columns:80px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:6px}
+.fig .b{display:flex;flex-direction:column;gap:3px}
+.fig .b i{display:block;height:11px;border-radius:3px}
+.fig .leg{display:flex;gap:14px;justify-content:center;margin-bottom:8px}
+.fig .leg span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px;background:var(--c)}
+.fig table{width:100%;border-collapse:collapse}.fig td,.fig th{border:1px solid #d8e3dd;padding:5px 8px;text-align:center}
+.fig .steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.fig .steps span{background:#e6f5c8;border-radius:8px;padding:6px 9px}
+textarea{width:100%;min-height:300px;border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--card);color:var(--ink);direction:ltr;font-family:Inter;line-height:1.7;resize:vertical}
+.wbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 0;flex-wrap:wrap}
+.wc{font:700 16px Inter;direction:ltr}.wc.ok{color:var(--ok)}
+.side{background:var(--soft);border-radius:16px;padding:18px}
+.side ul{padding-inline-start:20px;margin:6px 0 14px}
+.phr{display:flex;flex-wrap:wrap;gap:6px;direction:ltr}
+.phr span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 11px;font:14px Inter}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.report{margin-top:18px}
+.marked{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;direction:ltr;font-family:Inter;line-height:1.9;white-space:pre-wrap}
+.marked mark{background:light-dark(#ffe1db,#5a2a22);color:inherit;border-bottom:2px solid var(--coral);border-radius:3px;padding:0 2px}
+.marked mark sup{font-size:11px;color:var(--coral);font-weight:700;margin-left:2px}
+.iss{display:grid;gap:8px;margin-top:12px}
+.iss div{background:var(--soft);border-radius:10px;padding:10px 14px}
+.iss .fix{direction:ltr;font-family:Inter;color:var(--ok);font-weight:600;display:block}
+.iss b{color:var(--coral)}
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+.crit div{border-top:3px solid var(--acc);padding-top:8px;font-size:15px}
+@media(max-width:860px){.wgrid{grid-template-columns:1fr}}
+</style>
+<section data-view="writing" hidden><div class="page"><div class="wrap">
+  <h2>الكتابة: اكتب، افحص، صحّح</h2>
+  <p class="lead">اختر موضوعاً من النوع الذي يأتي في الاختبار، شغّل المؤقت، واكتب بالإنجليزي. اضغط "افحص مقالي" ليظهر لك كل خطأ في مكانه مع التصحيح وسببه.</p>
+  <div class="tabs" id="wTabs"></div>
+  <div class="wgrid">
+    <div>
+      <div class="prompt" id="wPrompt"></div>
+      <div class="wbar">
+        <span class="wc" id="wCount">0 words</span>
+        <span class="timer" id="wTimer">40:00</span>
+        <button id="wGo">ابدأ المؤقت</button>
+        <button class="btn" id="wCheck">افحص مقالي</button>
+      </div>
+      <textarea id="wText" placeholder="Start writing your answer here…" spellcheck="false"></textarea>
+      <div class="report" id="wReport"></div>
+    </div>
+    <div class="side" id="wSide"></div>
+  </div>
+</div></div></section>
+
+<!-- SPEAKING -->
+<style>
+.cue{background:var(--lime);color:var(--deep);border-radius:16px;padding:22px}
+.cue .en{font-size:17px}.cue ul{margin:8px 0 0;padding-left:22px}
+.stage{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.ring{font:700 34px Inter;direction:ltr;color:var(--acc)}
+.qs{display:grid;gap:8px;margin-top:10px}
+.qs div{background:var(--soft);border-radius:10px;padding:10px 14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;margin-top:22px}
+.self label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}
+.self input{width:20px;height:20px;margin-top:4px;accent-color:#00463c;flex:none}
+</style>
+<section data-view="speaking" hidden><div class="page"><div class="wrap">
+  <h2>المحادثة: محاكاة المقابلة</h2>
+  <p class="lead">المقابلة 11 إلى 14 دقيقة وثلاثة أجزاء. تكلّم بصوت عالٍ وسجّل نفسك بتطبيق المسجّل في جوالك، ثم اسمع التسجيل وقيّم نفسك بالقائمة تحت.</p>
+  <div class="cols">
+    <div>
+      <h3>الجزء الأول (4–5 دقائق) — أسئلة عنك</h3>
+      <div class="instr" id="p1Topic"></div>
+      <div class="qs en" id="p1"></div>
+      <button style="margin-top:10px" id="p1New">موضوع آخر</button>
+    </div>
+    <div>
+      <h3>الجزء الثاني (3–4 دقائق) — بطاقة الموضوع</h3>
+      <div class="cue" id="cue"></div>
+      <div class="stage">
+        <span class="ring" id="sClock">1:00</span>
+        <button class="btn" id="sPrep">ابدأ التحضير</button>
+        <button id="sNew">بطاقة أخرى</button>
+      </div>
+      <div class="instr" id="sState"></div>
+      <h3 style="margin-top:20px">الجزء الثالث (4–5 دقائق) — نقاش مرتبط بالبطاقة</h3>
+      <div class="qs en" id="p3"></div>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="side">
+      <b>قيّم تسجيلك</b>
+      <div class="self" id="selfChk"></div>
+      <div id="selfOut" class="instr" style="margin-top:8px"></div>
+    </div>
+    <div class="side">
+      <b>أخطاء شائعة عند المتحدثين العرب</b>
+      <ul id="spkErr"></ul>
+      <b>عبارات تكسب بها وقتاً وتربط أفكارك</b>
+      <div class="phr" style="margin-top:8px"><span>That's an interesting question…</span><span>To be honest,</span><span>What I mean is…</span><span>On the other hand,</span><span>For instance,</span><span>The main reason is…</span><span>Looking back,</span><span>It depends on…</span></div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- VOCAB -->
+<style>
+.flash{max-width:560px;margin:20px auto;text-align:center}
+.card{background:var(--deep);color:#fff;border-radius:20px;min-height:240px;padding:28px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;border:0;width:100%}
+.card .w{font:700 clamp(30px,6vw,44px) "Inter Tight"}
+.card .t{font-size:14px;color:#cfe5dc}
+.card .ar{font-size:24px;color:var(--lime);font-weight:700}
+.card .ex{font:16px Inter;direction:ltr;color:#e6f5c8;max-width:30em}
+.vrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.vquiz .opt{text-align:center;direction:rtl;font-family:inherit}
+.vlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:28px}
+.vlist div{background:var(--soft);border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;gap:8px}
+.vlist div.k{outline:2px solid var(--ok)}
+.vlist b{font-family:Inter;direction:ltr}
+</style>
+<section data-view="vocab" hidden><div class="page"><div class="wrap">
+  <h2>المفردات الأكاديمية</h2>
+  <p class="lead">كلمات تتكرر في القراءة وتحتاجها في الكتابة. البطاقات للحفظ، والاختبار السريع يتغير ترتيبه كل مرة.</p>
+  <div class="tabs"><button class="on" id="vtCards">البطاقات</button><button id="vtQuiz">اختبار سريع</button></div>
+  <div class="flash" id="vCardsBox">
+    <button class="card" id="vCard"></button>
+    <div class="vrow"><button id="vAgain">راجعها لاحقاً</button><button class="btn" id="vKnow">أعرفها ✓</button><button id="vShuffle">خلط</button></div>
+    <div class="instr" id="vCount" style="margin-top:10px"></div>
+  </div>
+  <div class="flash vquiz" id="vQuizBox" hidden></div>
+  <div class="vlist" id="vList"></div>
+</div></div></section>
+
+<!-- GUIDE -->
+<style>
+.gtab{width:100%;border-collapse:collapse;margin-top:14px}
+.gtab th,.gtab td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:start;vertical-align:top}
+.gtab th{background:var(--deep);color:#fff}
+.gtab td:first-child{font-weight:700;white-space:nowrap}
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:26px}
+.gcards div{background:var(--soft);border-radius:14px;padding:18px}
+.gcards ul{margin:6px 0 0;padding-inline-start:20px}
+</style>
+<section data-view="guide" hidden><div class="page"><div class="wrap">
+  <h2>دليل الاختبار: ماذا ينتظرك يوم IELTS؟</h2>
+  <p class="lead">الاختبار الأكاديمي مدته الكلية ساعتان و45 دقيقة. الاستماع والقراءة والكتابة في نفس اليوم بدون استراحة، والمقابلة في نفس اليوم أو خلال 7 أيام قبله أو بعده.</p>
+  <div style="overflow-x:auto"><table class="gtab">
+    <thead><tr><th>القسم</th><th>المدة</th><th>المحتوى</th></tr></thead>
+    <tbody>
+      <tr><td>الاستماع</td><td>حوالي 30 دقيقة</td><td>40 سؤالاً في 4 أجزاء: محادثة يومية، حديث فرد واحد في موقف اجتماعي، نقاش أكاديمي بين طلاب، محاضرة جامعية. تسمع كل تسجيل مرة واحدة فقط.</td></tr>
+      <tr><td>القراءة</td><td>60 دقيقة</td><td>40 سؤالاً على 3 قطع طويلة من كتب ومجلات وصحف، تصعب تدريجياً. لا يوجد وقت إضافي لنقل الإجابات.</td></tr>
+      <tr><td>الكتابة</td><td>60 دقيقة</td><td>Task 1: وصف رسم بياني أو جدول أو مخطط عملية في 150 كلمة على الأقل (20 دقيقة). Task 2: مقال في 250 كلمة على الأقل (40 دقيقة)، ووزنه ضعف وزن Task 1.</td></tr>
+      <tr><td>المحادثة</td><td>11–14 دقيقة</td><td>3 أجزاء مع ممتحِن: أسئلة عنك، حديث منفرد دقيقتين بعد دقيقة تحضير، ثم نقاش أعمق.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="gcards">
+    <div><h3>أنواع أسئلة الاستماع</h3><ul><li>Form / note / table completion</li><li>Multiple choice</li><li>Matching</li><li>Plan / map labelling</li><li>Sentence completion</li></ul></div>
+    <div><h3>أنواع أسئلة القراءة</h3><ul><li>True / False / Not Given</li><li>Yes / No / Not Given (آراء الكاتب)</li><li>Matching headings</li><li>Multiple choice</li><li>Sentence / summary completion</li></ul></div>
+    <div><h3>كيف تُحسب الدرجة؟</h3><p style="margin:0">في الاستماع والقراءة كل إجابة صحيحة بدرجة، والمجموع من 40 يتحول إلى سلم من 9 درجات بأنصاف الدرجات. الكتابة والمحادثة يقيّمها ممتحِن معتمد بأربعة معايير.</p></div>
+    <div><h3>معايير الكتابة والمحادثة</h3><p style="margin:0">الكتابة: الإجابة على المهمة، الترابط والتنظيم، المفردات، القواعد. المحادثة: الطلاقة والترابط، المفردات، القواعد، النطق.</p></div>
+  </div>
+  <p class="instr" style="margin-top:20px">المصادر: صفحات شكل الاختبار في British Council و Cambridge English و IDP. الأسئلة في هذا الموقع أصلية ومكتوبة على نفس الشكل، وليست من كتب Cambridge.</p>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">باند أب — موقع تدريبي مستقل وغير تابع لأي جهة رسمية لاختبار IELTS. النتائج تقديرية للتدريب فقط.</div></footer>
+<div id="modal"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+
+/* ================= QUESTION BANK ================= */
+const TF=["True","False","Not Given"],YN=["Yes","No","Not Given"];
+const READ=[
+{id:"r1",title:"Farming on the Rooftops",body:[
+"In many large cities, flat roofs that once held nothing but air-conditioning units are being turned into productive gardens. Supporters argue that rooftop farms shorten the distance food travels, reduce the heat absorbed by buildings and give residents a place to learn about growing food. A study in one European capital found that a planted roof could lower the temperature of the floor below by up to four degrees in summer.",
+"However, the movement faces practical limits. Not every roof can carry the weight of wet soil, and strengthening an old building is expensive. Water must be pumped upwards, and strong winds can damage young plants. For these reasons, many projects grow light crops such as herbs and salad leaves rather than heavy vegetables. Some operators have turned to hydroponics, which replaces soil with nutrient-rich water and cuts the load on the roof by around half.",
+"The financial picture is mixed. Restaurants are often willing to pay high prices for herbs picked the same morning, but most rooftop farms still depend on grants or volunteers. Researchers believe their main value may be educational rather than economic."],
+qs:[
+{t:"head",q:"Choose the correct heading for Paragraph B.",o:["Rising profits for city farmers","Physical challenges and how growers respond","The history of urban gardens","Benefits for building owners"],a:1,e:"الفقرة B تبدأ بـ However وتتكلم عن الوزن والماء والرياح ثم الحلول (محاصيل خفيفة، hydroponics). عنوان الأرباح يخص الفقرة C."},
+{t:"tf",q:"A planted roof can reduce the temperature of the floor below it by up to four degrees in summer.",o:TF,a:0,e:"الفقرة A تذكرها مباشرة: could lower the temperature of the floor below by up to four degrees in summer."},
+{t:"tf",q:"Hydroponics doubles the weight placed on a roof.",o:TF,a:1,e:"النص يقول العكس: cuts the load … by around half. النص يناقض الجملة، إذاً False وليست Not Given."},
+{t:"tf",q:"Rooftop farming was first developed in Asia.",o:TF,a:2,e:"النص لا يذكر أين بدأت زراعة الأسطح أبداً. الموضوع موجود لكن المعلومة غير موجودة، إذاً Not Given."},
+{t:"gap",q:"Researchers think the main value of rooftop farms may be ________ rather than economic. (ONE WORD ONLY)",acc:["educational"],e:"آخر جملة: their main value may be educational rather than economic."}]},
+{id:"r2",title:"The Box That Changed Trade",body:[
+"Before the 1950s, loading a cargo ship was slow and costly. Goods arrived at ports in sacks, barrels and crates of every size, and teams of dock workers carried them on board piece by piece. A ship could spend more time in port than at sea. In 1956, an American trucking businessman sent fifty-eight metal boxes from New Jersey to Texas on a converted tanker. Because the boxes could be lifted straight from a lorry onto the ship, the cost of loading fell dramatically.",
+"The idea spread slowly at first. Ports needed new cranes, and different companies used boxes of different sizes. Only when international standards for container dimensions were agreed in the late 1960s did the system become truly global. Today, the vast majority of the world's manufactured goods travel in standard containers.",
+"The change had consequences beyond shipping. Jobs on the docks fell sharply, and many old city ports declined as trade moved to large new terminals with deep water and open land. At the same time, cheaper transport made it practical for factories to buy parts from distant countries, helping create the global supply chains we know today."],
+qs:[
+{t:"mcq",q:"What was the main problem with shipping before the 1950s?",o:["Ships were too small to cross oceans.","Ships often spent longer in port than at sea.","There were not enough dock workers.","Goods were usually damaged by water."],a:1,e:"A ship could spend more time in port than at sea. الخيارات الأخرى لم تُذكر."},
+{t:"mcq",q:"What made the 1956 method cheaper?",o:["The ship was faster than normal cargo ships.","Dock workers were paid less.","Boxes moved straight from a lorry onto the ship.","Only fifty-eight boxes were carried."],a:2,e:"Because the boxes could be lifted straight from a lorry onto the ship. رقم 58 مذكور في النص لكنه ليس السبب، وهذا تشتيت مقصود."},
+{t:"tf",q:"Containers were used all over the world soon after 1956.",o:TF,a:1,e:"النص: The idea spread slowly at first، ولم تصبح عالمية إلا في أواخر الستينات. هذا يناقض soon after."},
+{t:"gap",q:"International standards for container ________ were agreed in the late 1960s. (ONE WORD ONLY)",acc:["dimensions"],e:"الكلمة في النص dimensions. في الإكمال يجب أن تأخذ الكلمة من النص، وsizes قد لا تُقبل."},
+{t:"head",q:"Choose the correct heading for Paragraph C.",o:["Wider effects on work and industry","A slow start for a new idea","Problems with early cranes","How ships became faster"],a:0,e:"الفقرة C عن الوظائف والموانئ وسلاسل الإمداد، أي آثار أوسع من الشحن. A slow start هو عنوان الفقرة B."}]},
+{id:"r3",title:"Why We Forget",body:[
+"In the 1880s, the German psychologist Hermann Ebbinghaus carried out an unusual experiment on himself. He memorised long lists of nonsense syllables, such as 'WID' and 'ZOF', and then tested how many he could recall after different periods of time. His results showed that forgetting is fastest in the first hours after learning and then slows down. This pattern became known as the forgetting curve.",
+"Ebbinghaus also noticed that each time he reviewed a list, he forgot it more slowly afterwards. Modern researchers call this the spacing effect: information studied in several short sessions spread over days is remembered far better than the same information studied in one long session. Despite this, many students still prefer to 'cram' the night before an exam, partly because cramming creates a strong but misleading feeling of mastery.",
+"Another powerful technique is retrieval practice. Instead of rereading notes, learners try to recall information from memory, for example by answering questions or using flashcards. The effort of remembering appears to strengthen the memory itself. Some educators argue that tests should therefore be seen not only as a way to measure learning, but as a way to create it."],
+qs:[
+{t:"mcq",q:"According to Paragraph A, when is forgetting fastest?",o:["In the first hours after learning","Several days after learning","When lists are very long","When the syllables are unfamiliar"],a:0,e:"forgetting is fastest in the first hours after learning and then slows down."},
+{t:"tf",q:"Ebbinghaus tested his memory method on other people as well as on himself.",o:TF,a:2,e:"النص يقول إنه أجرى التجربة على نفسه، لكنه لا يقول إنه لم يجربها على غيره. المعلومة غير موجودة، إذاً Not Given. هذا من أصعب الفخاخ."},
+{t:"tf",q:"Studying in several short sessions is more effective than one long session.",o:TF,a:0,e:"several short sessions … remembered far better than … one long session."},
+{t:"gap",q:"Students who cram often experience a misleading feeling of ________. (ONE WORD ONLY)",acc:["mastery"],e:"a strong but misleading feeling of mastery."},
+{t:"head",q:"Choose the correct heading for Paragraph C.",o:["Learning by remembering","Why exams cause stress","The problem with flashcards","A famous experiment"],a:0,e:"الفقرة C عن retrieval practice، أي أن محاولة التذكر نفسها تقوّي الذاكرة. flashcards مذكورة كمثال وليست الفكرة الرئيسية."}]},
+{id:"r4",title:"The Language of Bees",body:[
+"A honeybee that finds a good source of food returns to the hive and performs a remarkable movement known as the waggle dance. The bee runs in a straight line while shaking its body, then circles back and repeats the run many times. In the 1940s, the Austrian scientist Karl von Frisch showed that this dance carries precise information, and he later shared a Nobel Prize for his work on animal behaviour.",
+"The direction of the straight run tells other bees where to fly. Inside the dark hive, the dance is performed on a vertical surface, and the angle of the run compared with straight up represents the angle between the food and the sun. The length of the waggle run indicates distance: the longer the run, the further away the food.",
+"Not all scientists accepted von Frisch's ideas at first. Some argued that bees found food mainly by smell. It was only decades later, when researchers used small radar devices to follow individual bees, that it was confirmed that recruited bees really do fly in the direction the dance indicates."],
+qs:[
+{t:"gap",q:"The length of the waggle run shows the ________ to the food. (ONE WORD ONLY)",acc:["distance"],e:"The length of the waggle run indicates distance."},
+{t:"mcq",q:"What does the angle of the run represent?",o:["The angle between the food and the sun","The height of the flowers","The number of bees needed","The time of day"],a:0,e:"the angle of the run … represents the angle between the food and the sun."},
+{t:"tf",q:"Von Frisch was the only person to receive the Nobel Prize for this work.",o:TF,a:1,e:"النص يقول shared a Nobel Prize، أي أنه تقاسمها مع غيره. هذا يناقض the only person."},
+{t:"tf",q:"Some scientists believed bees found food mainly by smell.",o:TF,a:0,e:"Some argued that bees found food mainly by smell. لاحظ أن argued = believed."},
+{t:"head",q:"Choose the correct heading for Paragraph C.",o:["Doubts and later proof","How bees produce honey","Dancing in darkness","Radar used in farming"],a:0,e:"الفقرة C: شك العلماء أولاً ثم الإثبات بالرادار بعد عقود. Dancing in darkness يخص الفقرة B."}]},
+{id:"r5",title:"Is a Four-Day Week the Future?",body:[
+"Few workplace ideas have attracted as much attention in recent years as the four-day week. In several trials, employees kept their full salary while working one day less, and many organisations reported that output stayed the same or even improved. In my view, these results deserve to be taken seriously, but they should not be treated as proof that the model suits every business.",
+"The benefits for staff are fairly clear: more time for family, rest and exercise, and lower rates of burnout. Employers, too, may gain, since a shorter week can help them attract and keep skilled workers. However, it would be naive to assume that a hospital or a small shop could simply close for an extra day.",
+"Critics claim that the trials are biased because only enthusiastic companies volunteered. This is a fair point. Even so, the fact that so many managers chose to continue the shorter week after the trials ended suggests that the benefits were not imagined. The sensible next step is more careful research across a wider range of industries."],
+qs:[
+{t:"yn",q:"The writer believes the trial results prove the four-day week suits all businesses.",o:YN,a:1,e:"الكاتب يقول: they should not be treated as proof that the model suits every business. رأيه عكس الجملة، إذاً No."},
+{t:"yn",q:"The writer thinks hospitals could easily adopt a four-day week.",o:YN,a:1,e:"it would be naive to assume that a hospital … could simply close. الكاتب يرى ذلك سذاجة، إذاً No."},
+{t:"yn",q:"The writer accepts that critics have raised a reasonable concern.",o:YN,a:0,e:"This is a fair point = reasonable concern. الكاتب يوافق، إذاً Yes."},
+{t:"yn",q:"The writer predicts the four-day week will become law in most countries.",o:YN,a:2,e:"الكاتب لا يتكلم عن القوانين أبداً. لا يوجد رأي له في المسألة، إذاً Not Given."},
+{t:"mcq",q:"What does the writer recommend?",o:["Ending all trials immediately","More research across more industries","A four-day week for public services only","Reducing workers' salaries"],a:1,e:"The sensible next step is more careful research across a wider range of industries."}]},
+{id:"r6",title:"A Short History of Glass",body:[
+"Glass is so common today that it is easy to forget how remarkable it is. It is made mainly from sand, which is heated until it melts and then cooled so quickly that its atoms do not have time to form a regular crystal structure. Archaeologists believe that people in Mesopotamia were making glass objects more than four thousand years ago, although these early pieces were small beads rather than windows or bottles.",
+"For centuries glass remained a luxury. The great change came with the invention of glassblowing, probably along the eastern coast of the Mediterranean in the first century BC. By blowing air through a tube into melted glass, workers could produce thin, hollow containers quickly and cheaply, and glass vessels soon became ordinary household items across the Roman world.",
+"Clear window glass took much longer to perfect. Early windows were thick, uneven and often coloured. It was not until the twentieth century that a method of floating melted glass on a bath of liquid tin allowed manufacturers to produce large, perfectly flat sheets at low cost. This process is still used to make most of the world's window glass."],
+qs:[
+{t:"gap",q:"The earliest glass objects from Mesopotamia were small ________. (ONE WORD ONLY)",acc:["beads"],e:"these early pieces were small beads. انتبه لحرف s: الكلمة بصيغة الجمع في النص."},
+{t:"mcq",q:"Why was glassblowing important?",o:["It made glass clearer.","It allowed thin containers to be made quickly and cheaply.","It made coloured windows possible.","It replaced sand with other materials."],a:1,e:"workers could produce thin, hollow containers quickly and cheaply."},
+{t:"tf",q:"Glassblowing was definitely invented in Rome.",o:TF,a:1,e:"النص: probably along the eastern coast of the Mediterranean، وليس روما. كلمة definitely في السؤال تجعلها أقوى من النص."},
+{t:"gap",q:"Modern flat glass is made by floating melted glass on liquid ________. (ONE WORD ONLY)",acc:["tin"],e:"floating melted glass on a bath of liquid tin."},
+{t:"head",q:"Choose the correct heading for Paragraph A.",o:["What glass is and where it began","Glass in Roman homes","The problem with early windows","Why sand became expensive"],a:0,e:"الفقرة A تعرّف الزجاج وتذكر أول ظهوره في بلاد الرافدين."}]}
+];
+const LIST=[
+{id:"l1",part:1,title:"Booking a language course",lines:[["W","Good morning, Riverside Language Centre. How can I help?"],["M","Hi, I'd like to join the evening conversation course."],["W","Of course. Can I take your surname?"],["M","Yes, it's Harlow. That's H, A, R, L, O, W."],["W","Thank you. The next course starts on the fourteenth of March and runs for eight weeks."],["M","Great. How much does it cost?"],["W","The full price is two hundred and twenty pounds, but students get a discount, so for you it's one hundred and ninety pounds."],["M","I'm a student, so that's perfect."],["W","Lessons are on Tuesday evenings. We used to meet on Thursdays, but that changed this year. You'll be in Room twelve, on the second floor."],["M","Should I bring anything?"],["W","Just a notebook. We provide the course book."]],
+qs:[
+{t:"gap",q:"Surname: ________",acc:["harlow"],e:"المتصل تهجّى الاسم حرفاً حرفاً: H-A-R-L-O-W. في الجزء الأول التهجئة تأتي كثيراً، فتدرّب على الحروف الإنجليزية بالسمع."},
+{t:"gap",q:"Course start date: ________ March",acc:["14","14th","fourteenth"],e:"the fourteenth of March. اكتب الرقم 14 لتتجنب أخطاء الإملاء."},
+{t:"gap",q:"Price for students: £________",acc:["190"],e:"السعر الكامل 220، لكن سعر الطالب 190. الإجابة دائماً هي المعلومة التي تخص السائل."},
+{t:"gap",q:"Day of lessons: ________",acc:["tuesday","tuesdays"],e:"Tuesday evenings. ذُكر Thursday كمعلومة قديمة تغيّرت (used to)، وهذا تشتيت مقصود."},
+{t:"gap",q:"Room number: ________",acc:["12","twelve"],e:"Room twelve, on the second floor. لا تخلط بين رقم الغرفة ورقم الطابق."}]},
+{id:"l2",part:1,title:"Joining a sports club",lines:[["W","Good afternoon, Parkside Sports Club. How can I help you?"],["M","Hello. I'm interested in becoming a member. Could you tell me about the options?"],["W","Of course. We have a standard membership, which is thirty-five pounds a month, and an off-peak membership for twenty-two pounds, which you can only use before four in the afternoon."],["M","I work during the day, so I'll need the standard one."],["W","Fine. Can I have your name?"],["M","It's Daniel Okafor. That's O, K, A, F, O, R."],["W","And how did you hear about us?"],["M","Well, I first saw an advert online, but it was actually a colleague who persuaded me to join."],["W","Great. All new members get a free session with a trainer. Would Saturday suit you?"],["M","Is Saturday possible? Oh, actually, I'm busy on Saturday."],["W","Then how about Sunday morning at ten?"],["M","Sunday's fine."]],
+qs:[
+{t:"gap",q:"Type of membership: ________",acc:["standard"],e:"I'll need the standard one، لأنه يعمل نهاراً ولا يناسبه off-peak."},
+{t:"gap",q:"Monthly cost: £________",acc:["35"],e:"standard = 35. رقم 22 لـ off-peak، والسؤال عن العضوية التي اختارها."},
+{t:"gap",q:"Surname: ________",acc:["okafor"],e:"O-K-A-F-O-R."},
+{t:"mcq",q:"Who persuaded Daniel to join the club?",o:["An online advert","A colleague","A friend","A trainer"],a:1,e:"رأى الإعلان أولاً لكن الذي أقنعه زميل: it was actually a colleague. كلمة actually تشير للمعلومة الصحيحة."},
+{t:"gap",q:"Day of free trainer session: ________",acc:["sunday"],e:"اقترحت السبت ثم صحّح نفسه: I'm busy on Saturday، فاتفقوا على Sunday."}]},
+{id:"l3",part:2,title:"A tour of the Harbour Museum",lines:[["N","Welcome to the Harbour Museum. The tour lasts about forty minutes. We'll begin here on the ground floor, where you'll find our collection of old fishing boats. The oldest boat was built over two hundred years ago."],["N","Please note that photography is allowed everywhere except in the map room on the first floor, because the old maps are sensitive to light."],["N","The café is next to the main entrance and is open until five o'clock, although the museum itself closes at six."],["N","Finally, if you'd like to visit again, an annual pass costs just fifteen pounds, which is less than the price of two single tickets."]],
+qs:[
+{t:"mcq",q:"How long does the tour last?",o:["About 20 minutes","About 40 minutes","About an hour","About two hours"],a:1,e:"The tour lasts about forty minutes. انتبه للفرق بين forty و fourteen في النطق."},
+{t:"mcq",q:"What is on the ground floor?",o:["Old maps","The café","Old fishing boats","A gift shop"],a:2,e:"on the ground floor … our collection of old fishing boats."},
+{t:"mcq",q:"Where is photography NOT allowed?",o:["The boat hall","The map room","The café","The entrance"],a:1,e:"except in the map room."},
+{t:"mcq",q:"What time does the museum close?",o:["4 o'clock","5 o'clock","6 o'clock","7 o'clock"],a:2,e:"المقهى يغلق الساعة 5، والمتحف الساعة 6. السؤال عن المتحف."},
+{t:"mcq",q:"What is said about the annual pass?",o:["It costs £50.","It is free for students.","It costs less than two single tickets.","It includes the café."],a:2,e:"which is less than the price of two single tickets."}]},
+{id:"l4",part:2,title:"The new community library",lines:[["N","Good evening, everyone, and thank you for coming to hear about the new Westfield Community Library, which opens next month."],["N","The building has three floors. The children's section is on the ground floor, next to a small garden where we'll hold story sessions in summer. The first floor is the quiet study area, and you'll need to book a desk online if you want to stay longer than two hours."],["N","On the top floor there's a computer room and a meeting space that local groups can use free of charge."],["N","Membership is free for everyone who lives in the area, and members can borrow up to eight books at a time. That's two more than at the old library."],["N","We originally planned to open on Sundays, but because of staff numbers we'll open Monday to Saturday only."]],
+qs:[
+{t:"mcq",q:"Where is the children's section?",o:["Ground floor","First floor","Top floor","In the garden"],a:0,e:"The children's section is on the ground floor. الحديقة بجانبه لكنها ليست مكانه."},
+{t:"mcq",q:"When do visitors need to book a desk?",o:["Always","At weekends","To stay longer than two hours","To use a computer"],a:2,e:"if you want to stay longer than two hours."},
+{t:"mcq",q:"What is said about the meeting space?",o:["It must be booked a month ahead.","Local groups can use it free.","It is on the first floor.","It is only for children."],a:1,e:"a meeting space that local groups can use free of charge."},
+{t:"gap",q:"Members can borrow up to ________ books at a time.",acc:["8","eight"],e:"up to eight books. رقم 6 (العدد القديم) لم يُقل صراحة، والمطلوب العدد الجديد."},
+{t:"mcq",q:"On which days will the library open?",o:["Every day","Monday to Friday","Monday to Saturday","Sunday only"],a:2,e:"originally planned to open on Sundays, but … Monday to Saturday only. الخطة الأصلية تغيّرت."}]},
+{id:"l5",part:3,title:"Choosing a campus and a project",lines:[["W","So, Tom, have you decided which campus you'll be studying at next year?"],["M","Not completely. At first I wanted the East campus, because it's closest to my flat."],["W","That makes sense. But the engineering labs there are quite old."],["M","Exactly, that's what worried me. Then I looked at the North campus, which has brand-new labs, but the bus journey would take over an hour each way."],["W","What about West? It has good labs and a direct train line."],["M","Yes, I visited it last week. The labs are modern, and the train only takes twenty minutes. The library's a bit small, but I can live with that."],["W","So is that your choice?"],["M","I think so. Yes, I'll go for West."],["W","Good. Now, for your first-year project, have you chosen a topic?"],["M","My tutor suggested solar panels, but there's already a lot of research on that. I'd rather look at water recycling in buildings."]],
+qs:[
+{t:"mcq",q:"Which campus does Tom finally choose?",o:["East","West","North","South"],a:1,e:"ذكر East أولاً ثم North، لكن القرار النهائي: I'll go for West. في الجزء الثالث المتحدث يغيّر رأيه كثيراً، فانتظر القرار الأخير."},
+{t:"mcq",q:"Why did Tom decide against the East campus?",o:["It was too far from his flat.","Its labs were old.","It had no train line.","Its library was small."],a:1,e:"East قريب من شقته، لكن the engineering labs there are quite old … that's what worried me."},
+{t:"mcq",q:"What was the problem with the North campus?",o:["The labs were old.","The journey was too long.","It was too expensive.","It had no library."],a:1,e:"the bus journey would take over an hour each way."},
+{t:"mcq",q:"What does Tom think about the library at West?",o:["It is excellent.","It is too small to use.","It is small but acceptable.","He has not seen it."],a:2,e:"a bit small, but I can live with that = مقبول رغم صغره."},
+{t:"mcq",q:"What topic does Tom want for his project?",o:["Solar panels","Water recycling","Train transport","Building materials"],a:1,e:"المشرف اقترح solar panels، لكن Tom يفضّل water recycling (I'd rather)."}]},
+{id:"l6",part:3,title:"Planning a group presentation",lines:[["W","Ali, we need to plan our presentation on plastic packaging. It's due on the twelfth."],["M","Actually, I checked the course page this morning. It's been moved to the nineteenth."],["W","Oh, good, more time. How should we divide the work?"],["M","I could do the research on supermarket packaging, since I've already collected some data from three local stores."],["W","Fine. Then I'll focus on what shoppers think. I was going to use interviews, but a questionnaire would reach more people."],["M","Agreed. How many slides are we allowed?"],["W","The limit is fifteen, but the tutor said ten is ideal."],["M","Let's aim for ten, then. What was her main criticism of our last presentation?"],["W","She said our data was good, but we spoke too fast. So let's rehearse together at least twice."]],
+qs:[
+{t:"gap",q:"Presentation due date: the ________ (write a number)",acc:["19","19th","nineteenth"],e:"قيل 12 ثم صُحّح: It's been moved to the nineteenth."},
+{t:"mcq",q:"What will Ali research?",o:["Shoppers' opinions","Supermarket packaging","Recycling centres","Plastic production"],a:1,e:"I could do the research on supermarket packaging."},
+{t:"mcq",q:"How will Sara collect shoppers' opinions?",o:["Interviews","A questionnaire","Online reviews","Observation"],a:1,e:"I was going to use interviews, but a questionnaire would reach more people. عبارة was going to تعني خطة تغيّرت."},
+{t:"gap",q:"Number of slides they will aim for: ________",acc:["10","ten"],e:"الحد الأقصى 15، لكنهم سيهدفون إلى 10."},
+{t:"mcq",q:"What was the tutor's main criticism last time?",o:["Weak data","Too many slides","Speaking too fast","Poor teamwork"],a:2,e:"our data was good, but we spoke too fast."}]},
+{id:"l7",part:4,title:"Lecture: Urban heat islands",lines:[["N","Today I'm going to talk about the urban heat island effect. This term describes the way cities are often warmer than the countryside around them. The difference is usually greatest at night, when buildings and roads slowly release the heat they have stored during the day."],["N","One major cause is the materials used in cities. Dark surfaces such as asphalt absorb a large amount of sunlight. Another cause is the lack of vegetation. Plants cool the air by releasing water from their leaves. Heat from cars and air-conditioning units also adds to the problem."],["N","So, what can cities do? One effective solution is the cool roof, which is simply a roof painted white or another light colour so that it reflects sunlight. Planting trees along streets provides shade as well as cooling."]],
+qs:[
+{t:"gap",q:"The temperature difference is usually greatest at ________.",acc:["night"],e:"The difference is usually greatest at night."},
+{t:"gap",q:"Dark surfaces such as ________ absorb a lot of sunlight.",acc:["asphalt"],e:"Dark surfaces such as asphalt. الإملاء مهم: a-s-p-h-a-l-t."},
+{t:"gap",q:"Plants cool the air by releasing water from their ________.",acc:["leaves"],e:"from their leaves. leafs خطأ إملائي يُحسب خطأ كاملاً."},
+{t:"gap",q:"A cool roof is painted white or another ________ colour.",acc:["light"],e:"a roof painted white or another light colour."},
+{t:"gap",q:"Trees along streets provide ________ as well as cooling.",acc:["shade"],e:"provides shade as well as cooling."}]},
+{id:"l8",part:4,title:"Lecture: The Arctic tern",lines:[["N","In this lecture we'll look at one of the most impressive travellers in the natural world: the Arctic tern. This small seabird weighs only about one hundred grams, yet it makes the longest known migration of any animal."],["N","Each year it flies from its breeding grounds in the Arctic to the Antarctic and back again. Tracking studies have recorded round trips of around seventy thousand kilometres."],["N","Interestingly, the birds do not fly in a straight line. They follow a curved route, which allows them to use the winds and save energy. Because they spend summer in both polar regions, Arctic terns probably see more daylight than any other creature on Earth."],["N","Scientists are now concerned that changes in ocean temperatures may reduce the supply of small fish that the terns depend on during their journey."]],
+qs:[
+{t:"gap",q:"Weight of the bird: about ________ grams",acc:["100","one hundred"],e:"weighs only about one hundred grams."},
+{t:"gap",q:"Length of round trip: around ________ kilometres",acc:["70000","70 000","seventy thousand"],e:"around seventy thousand kilometres = 70,000."},
+{t:"mcq",q:"Why do the birds follow a curved route?",o:["To avoid predators","To use the winds and save energy","To find nesting sites","To stay near land"],a:1,e:"which allows them to use the winds and save energy."},
+{t:"mcq",q:"Arctic terns probably experience more ________ than any other animal.",o:["cold","daylight","rain","darkness"],a:1,e:"probably see more daylight than any other creature."},
+{t:"gap",q:"Concern: a smaller supply of small ________ for the birds to eat.",acc:["fish"],e:"reduce the supply of small fish."}]}
+];
+/* flatten */
+const Q={};
+READ.forEach(u=>u.qs.forEach((q,k)=>Q[u.id+"-"+k]={...q,id:u.id+"-"+k,unit:u.id,skill:"reading",type:"r-"+q.t}));
+LIST.forEach(u=>u.qs.forEach((q,k)=>Q[u.id+"-"+k]={...q,id:u.id+"-"+k,unit:u.id,skill:"listening",type:"l-"+(q.t==="gap"?"gap":"mcq")}));
+const UNIT={};READ.forEach(u=>UNIT[u.id]=u);LIST.forEach(u=>UNIT[u.id]=u);
+
+const TYPES={
+"r-tf":{n:"True / False / Not Given",why:"أكثر سبب للخطأ هو الخلط بين False و Not Given، أو الإجابة من معلوماتك العامة بدل النص.",steps:["حدد الكلمات المفتاحية في الجملة، خصوصاً الأسماء والأرقام والتواريخ.","ابحث عن مرادفاتها في النص، فالاختبار نادراً ما يكرر نفس الكلمة.","إذا قال النص نفس المعنى فهي True. إذا قال العكس فهي False. إذا لم يقل شيئاً عن هذه النقطة فهي Not Given.","احذر الكلمات التي تغيّر المعنى: only, all, always, definitely, never."]},
+"r-yn":{n:"Yes / No / Not Given",why:"هنا تبحث عن رأي الكاتب وليس عن الحقائق. الخطأ الشائع هو الخلط بين ما يقوله الآخرون (critics claim) وما يراه الكاتب.",steps:["ابحث عن عبارات الرأي: In my view, it would be naive, this is a fair point.","Yes إذا وافق رأي الكاتب الجملة، و No إذا خالفها.","Not Given إذا لم يعبّر الكاتب عن رأي في هذه النقطة بالذات."]},
+"r-head":{n:"Matching headings",why:"يخطئ الطلاب لأنهم يختارون العنوان الذي يحتوي كلمة موجودة في الفقرة، بدل العنوان الذي يلخص الفكرة الرئيسية.",steps:["اقرأ أول جملتين وآخر جملة في الفقرة، ففيها غالباً الفكرة الرئيسية.","لخّص الفقرة لنفسك في 4 كلمات قبل النظر للعناوين.","الكلمات المكررة بين العنوان والفقرة غالباً فخ.","انتبه لكلمات الانتقال مثل However في بداية الفقرة، فهي تكشف اتجاهها."]},
+"r-mcq":{n:"Multiple choice (قراءة)",why:"كل الخيارات عادة مذكورة في النص بشكل ما، والخطأ يأتي من اختيار معلومة صحيحة لا تجيب على السؤال.",steps:["اقرأ السؤال وحدد ما يُسأل عنه بالضبط: السبب؟ النتيجة؟ المشكلة؟","حدد الجزء من النص ثم اقرأه بعناية قبل النظر للخيارات.","استبعد الخيارات التي فيها معلومة غير موجودة أو مبالغ فيها."]},
+"r-gap":{n:"Sentence / summary completion",why:"تضيع الدرجة بتجاوز عدد الكلمات المسموح، أو تغيير صيغة الكلمة، أو الخطأ الإملائي.",steps:["اقرأ التعليمات: ONE WORD ONLY تعني كلمة واحدة فقط.","توقّع نوع الكلمة الناقصة: اسم؟ صفة؟ رقم؟ مفرد أم جمع؟","انسخ الكلمة من النص كما هي، بنفس الإملاء وحرف s."]},
+"l-gap":{n:"Form / note completion (استماع)",why:"الأخطاء الأشهر: إملاء الأسماء المتهجّاة، والأرقام المتشابهة (15/50)، وكتابة المعلومة الأولى قبل أن يصحّحها المتحدث.",steps:["قبل التسجيل اقرأ الفراغات وتوقع نوع الإجابة: اسم، رقم، يوم.","تدرّب على أسماء الحروف الإنجليزية: A, E, I, G, J, R, W تسبب أكثر الأخطاء.","إذا سمعت actually أو sorry أو was going to فالمعلومة على وشك التغيير.","اكتب الأرقام كأرقام، وراجع الجمع والإملاء."]},
+"l-mcq":{n:"Multiple choice (استماع)",why:"المتحدثون يذكرون عادة كل الخيارات، لكن واحداً فقط هو الصحيح. الخطأ يأتي من اختيار أول شيء تسمعه.",steps:["ظلّل الكلمة المفتاحية في السؤال قبل التسجيل.","لا تختر عند أول ذكر للخيار، وانتظر حتى ينتهي المتحدث من الفكرة.","انتبه لكلمات النفي والتغيير: but, however, I'd rather, at first."]}
+};
+
+/* ================= TESTS (library) ================= */
+const LIB=[
+{n:"Academic Test 1",r:["r1","r2","r3"],l:["l1","l3","l5","l7"]},
+{n:"Academic Test 2",r:["r4","r5","r6"],l:["l2","l4","l6","l8"]},
+{n:"Academic Test 3",r:["r1","r4","r6"],l:["l2","l3","l6","l7"]},
+{n:"Academic Test 4",r:["r2","r3","r5"],l:["l1","l4","l5","l8"]}
+];
+function randomSet(){const byPart=p=>shuffle(LIST.filter(u=>u.part===p))[0].id;return{n:"اختبار عشوائي متجدد",r:shuffle(READ.map(u=>u.id)).slice(0,3),l:[1,2,3,4].map(byPart)}}
+const unitQs=ids=>ids.flatMap(id=>UNIT[id].qs.map((_,k)=>id+"-"+k));
+const bandOf=r=>r>=39?9:r>=37?8.5:r>=35?8:r>=33?7.5:r>=30?7:r>=27?6.5:r>=23?6:r>=19?5.5:r>=15?5:r>=13?4.5:r>=10?4:r>=6?3.5:3;
+
+/* ================= stats ================= */
+let ST=store.get("bu_stats",{});      // {type:{c,n}}
+let WRONG=store.get("bu_wrong",[]);   // [{id,your}]
+let HIST=store.get("bu_hist",[]);
+let WERR=store.get("bu_werr",{});     // writing error counts
+function record(id,ok,your){
+  const ty=Q[id].type;ST[ty]=ST[ty]||{c:0,n:0};ST[ty].n++;if(ok)ST[ty].c++;
+  WRONG=WRONG.filter(w=>w.id!==id);if(!ok)WRONG.unshift({id,your:String(your)});WRONG=WRONG.slice(0,40);
+  store.set("bu_stats",ST);store.set("bu_wrong",WRONG);
+}
+function weakTypes(){return Object.entries(ST).filter(([,s])=>s.n>=2).map(([t,s])=>({t,p:s.c/s.n,...s})).sort((a,b)=>a.p-b.p)}
+
+/* ================= home stats ================= */
+$("homeStats").innerHTML=`<div><b>${Object.keys(Q).length}</b>سؤال في البنك</div><div><b>${READ.length+LIST.length}</b>قطعة وتسجيل</div><div><b>7</b>أنواع أسئلة</div>`;
+
+/* ================= library ================= */
+function renderLib(){
+  const all=[...LIB.map((t,i)=>({...t,key:"t"+i})),{n:"اختبار عشوائي متجدد",key:"random",rand:true}];
+  $("lib").innerHTML=all.map((t,i)=>`<div class="test"><button data-open="${i}" aria-expanded="${i===0}"><span>${t.n}${t.rand?" · قطع وتسجيلات مختلفة كل مرة":""}</span><span>⌄</span></button>
+  <div class="in" ${i===0?"":"hidden"}>
+    <div class="mode"><h3>نمط التدريب</h3><p>بدون وقت. التصحيح والشرح يظهر بعد كل سؤال، وتقدر تعيد الاستماع.</p>
+      <div class="row"><button data-run="${t.key}|practice|listening">الاستماع</button><button data-run="${t.key}|practice|reading">القراءة</button><a href="#writing" style="display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none">الكتابة</a><a href="#speaking" style="display:inline-flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none">المحادثة</a></div></div>
+    <div class="mode"><h3>محاكاة الاختبار الرسمي</h3><p>استماع ثم قراءة بوقت محسوب (دقيقة ونصف لكل سؤال)، كل تسجيل يُسمع مرة واحدة، والنتيجة في النهاية.</p>
+      <div class="row"><button class="btn coral" data-run="${t.key}|mock">ابدأ المحاكاة</button></div>
+      ${t.rand?"":`<div class="cover">${t.r.map(r=>`<span class="en">${UNIT[r].title}</span>`).join('')}</div>`}</div>
+  </div></div>`).join('');
+}
+$("lib").addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(!b)return;const p=b.nextElementSibling;p.hidden=!p.hidden;b.setAttribute("aria-expanded",!p.hidden)});
+
+/* ================= audio (recorded mp3) ================= */
+const AUD=new Audio();AUD.preload="auto";let AID=null;
+const isMock=()=>T&&T.mode==="mock"&&!T.review;
+function loadAudio(id){if(AID!==id){AUD.pause();AID=id;AUD.src="audio/"+id+".mp3";AUD.playbackRate=1}}
+function stopAudio(){AUD.pause();drawPlayer()}
+function toggleAudio(id){
+  loadAudio(id);
+  if(!AUD.paused){if(isMock())return;AUD.pause();return}
+  if(isMock()){if(T.played[id])return;T.played[id]=1;AUD.currentTime=0}
+  AUD.play().catch(()=>{if(isMock())delete T.played[id];showModal("تعذّر تشغيل الصوت. تأكد أن الجوال ليس على الوضع الصامت وأن الصوت مرتفع، ثم اضغط تشغيل مرة أخرى.",[["حسناً"]])});
+}
+["timeupdate","play","pause","ended","loadedmetadata","ratechange"].forEach(ev=>AUD.addEventListener(ev,drawPlayer));
+function drawPlayer(){
+  const el=document.querySelector(".player");if(!el)return;
+  const id=el.dataset.id,mine=AID===id,d=mine&&isFinite(AUD.duration)?AUD.duration:0,cur=mine?AUD.currentTime:0,playing=mine&&!AUD.paused;
+  const sk=el.querySelector("input");if(sk&&document.activeElement!==sk){sk.max=d||1;sk.value=cur}
+  const tr=el.querySelector(".track i");if(tr)tr.style.width=(d?cur/d*100:0)+"%";
+  el.querySelector("span").textContent=fmt(cur)+" / "+(d?fmt(d):"--:--");
+  const b=el.querySelector("button");b.textContent=playing?"❚❚":"▶";b.setAttribute("aria-label",playing?"إيقاف مؤقت":"تشغيل");
+  const sp=$("spd");if(sp)sp.textContent=(mine?AUD.playbackRate:1)===1?"1×":"0.85×";
+  if(isMock()){b.disabled=!!(playing||T.played[id]);const n=$("playNote");if(n)n.textContent=T.played[id]&&!playing?"تم تشغيل هذا التسجيل، ولا يمكن إعادته كما في الاختبار الحقيقي.":playing?"التسجيل يعمل. أجب على الأسئلة أثناء الاستماع.":"اقرأ الأسئلة أولاً، ثم اضغط تشغيل. يُسمع التسجيل مرة واحدة فقط بدون إيقاف."}
+}
+
+/* ================= modal ================= */
+function showModal(msg,btns){
+  $("modal").innerHTML=`<div class="modal" role="dialog" aria-modal="true"><div><p>${msg}</p><div class="row">${btns.map((b,i)=>`<button class="${i===btns.length-1?'btn':''}" data-m="${i}">${b[0]}</button>`).join('')}</div></div></div>`;
+  $("modal").querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>{$("modal").innerHTML="";const f=btns[+b.dataset.m][1];if(f)f()});
+}
+
+/* ================= test engine ================= */
+let T=null,clock=null;
+function startRun(spec){
+  const [key,mode,skill]=spec.split("|");
+  let set,title;
+  if(key==="weak"){
+    const wt=weakTypes().filter(x=>x.p<.85).slice(0,2).map(x=>x.t);
+    if(!wt.length){showModal("لا توجد بيانات كافية بعد، أو أن دقتك عالية في كل الأنواع. حل اختباراً واحداً على الأقل أولاً.",[["حسناً"]]);return}
+    const wrongIds=WRONG.map(w=>w.id).filter(id=>wt.includes(Q[id].type));
+    const others=shuffle(Object.keys(Q).filter(id=>wt.includes(Q[id].type)&&!wrongIds.includes(id)));
+    const items=[...wrongIds,...others].slice(0,12);
+    items.sort((a,b)=>Q[a].skill===Q[b].skill?0:Q[a].skill==="listening"?-1:1);
+    T=newT("تدريب على نقاط ضعفك: "+wt.map(t=>TYPES[t].n).join(" + "),"practice",items);
+  }else{
+    set=key==="random"?randomSet():LIB[+key.slice(1)];title=set.n;
+    let items=[];
+    if(mode==="mock"||skill==="listening")items=items.concat(unitQs(set.l));
+    if(mode==="mock"||skill==="reading")items=items.concat(unitQs(set.r));
+    T=newT(title+(mode==="mock"?" · محاكاة":skill==="reading"?" · قراءة":" · استماع"),mode,items);
+  }
+  stopAudio();location.hash="test";if(T.mode==="mock")runClock();renderTest();
+}
+function newT(title,mode,items){
+  const perm={};items.forEach(id=>{const q=Q[id];if(q.o)perm[id]=q.t==="tf"||q.t==="yn"?q.o.map((_,i)=>i):shuffle(q.o.map((_,i)=>i))});
+  return{title,mode,items,perm,ans:{},checked:{},i:0,left:Math.round(items.length*90),done:false,review:false,played:{}};
+}
+function runClock(){clearInterval(clock);clock=setInterval(()=>{if(!T||T.done||T.mode!=="mock")return clearInterval(clock);T.left--;const el=$("tClock");if(el){el.textContent=fmt(T.left);el.classList.toggle("low",T.left<180)}if(T.left<=0){T.left=0;finish()}},1000)}
+const norm=s=>String(s).trim().toLowerCase().replace(/[£,.]/g,"").replace(/^the\s+/,"").replace(/\s+/g," ");
+function isRight(id){const q=Q[id],a=T.ans[id];if(a==null||a==="")return false;return q.t==="gap"?q.acc.map(norm).includes(norm(a)):a===q.a}
+const answered=id=>T.ans[id]!=null&&T.ans[id]!=="";
+const showFb=id=>T.review||(T.mode==="practice"&&T.checked[id]);
+function yourText(id){const q=Q[id],a=T.ans[id];if(!answered(id))return"بدون إجابة";return q.t==="gap"?a:q.o[a]}
+function rightText(id){const q=Q[id];return q.t==="gap"?q.acc[0]:q.o[q.a]}
+
+function renderTest(){
+  const box=$("testBox");
+  if(!T){box.innerHTML=`<h2>اختر اختباراً من المكتبة</h2><p class="lead">كل اختبار فيه استماع من 4 أجزاء وقراءة من 3 قطع.</p><a class="btn" href="#library" style="display:inline-flex;align-items:center;padding:0 18px;border-radius:10px;text-decoration:none">المكتبة</a>`;return}
+  if(T.done&&!T.review)return renderResult();
+  const id=T.items[T.i],q=Q[id],u=UNIT[q.unit],n=T.items.length,un=T.items.filter(x=>!answered(x)).length,fb=showFb(id);
+  let ctx="";
+  if(q.skill==="reading"){ctx=`<div class="passage en"><h4>Reading — ${u.title}</h4>${u.body.map((b,k)=>`<p><b>${"ABC"[k]}</b> ${b}</p>`).join('')}</div>`}
+  else{
+    const nums=T.items.map((x,k)=>Q[x].unit===q.unit?k+1:0).filter(Boolean);
+    ctx=`<div class="instr">Listening Part ${u.part} — ${u.title} · الأسئلة ${nums[0]}–${nums[nums.length-1]} على هذا التسجيل</div>
+    ${isMock()?`<div class="player" data-id="${u.id}"><button>▶</button><div class="track"><i></i></div><span></span></div>`:`<div class="player" data-id="${u.id}"><button>▶</button><input type="range" id="seek" min="0" max="1" step="0.1" value="0" aria-label="تقدّم التسجيل"><span></span><button id="spd" class="spd" aria-label="سرعة التشغيل">1×</button></div>`}
+    <div class="instr" id="playNote"></div>
+    ${T.mode!=="mock"||T.review?`<details><summary>عرض نص التسجيل</summary><div class="en" style="color:var(--mute)">${u.lines.map(l=>`<p style="margin:0 0 6px"><b>${l[0]==="N"?"Speaker":l[0]==="W"?"Woman":"Man"}:</b> ${l[1]}</p>`).join('')}</div></details>`:""}`;
+  }
+  let body="";
+  if(q.t==="gap"){
+    body=`<div class="gaprow"><input class="gap" id="gapIn" value="${esc(T.ans[id]??"")}" autocomplete="off" autocapitalize="off" spellcheck="false" ${fb?"disabled":""} aria-label="إجابتك">${T.mode==="practice"&&!fb?`<button class="btn" id="chk">تحقق</button>`:""}</div>`;
+  }else{
+    body=T.perm[id].map((oi,k)=>{
+      let c=T.ans[id]===oi?"sel":"";
+      if(fb){if(oi===q.a)c="right";else if(T.ans[id]===oi)c="wrong"}
+      return `<button class="opt ${c}" data-o="${oi}" ${fb?"disabled":""}>${q.t==="tf"||q.t==="yn"?"":String.fromCharCode(65+k)+". "}${esc(q.o[oi])}</button>`}).join('');
+  }
+  let ex="";
+  if(fb){const ok=isRight(id);ex=`<div class="explain"><div class="v ${ok?"ok":"no"}">${ok?"✓ إجابة صحيحة":`✗ إجابتك: <span class="en">${esc(yourText(id))}</span> — الصحيح: <span class="en">${esc(rightText(id))}</span>`}</div>${q.e}${ok?"":`<div class="tip"><b>كيف تتجنب هذا الخطأ في ${TYPES[q.type].n}:</b> ${TYPES[q.type].steps[0]}</div>`}</div>`}
+  const gridCls=x=>{if(T.review)return isRight(x)?"a r":"a w";if(T.mode==="practice"&&T.checked[x])return isRight(x)?"a r":"a w";return answered(x)?"a":""};
+  box.innerHTML=`<div class="thead"><b>${esc(T.title)}</b>${T.review?`<button class="btn" id="backRes">العودة للنتيجة</button>`:T.mode==="mock"?`<span class="timer" id="tClock">${fmt(T.left)}</span>`:`<button id="fin2">إنهاء وعرض النتيجة</button>`}</div>
+  <div class="grid">${T.items.map((x,k)=>`<button class="${gridCls(x)} ${k===T.i?"cur":""}" data-g="${k}" aria-label="سؤال ${k+1}">${k+1}</button>`).join('')}</div>
+  <div class="meta"><span>${T.i+1} / ${n}</span>${T.review?"":`<span id="unc">أسئلة بدون إجابة: ${un}</span>`}</div>
+  <div class="bar"><i style="width:${(T.i+1)/n*100}%"></i></div>
+  ${ctx}
+  <span class="qtag">${TYPES[q.type].n}</span>
+  <div class="qtitle en">Q${T.i+1} — ${esc(q.q)}</div>
+  ${body}${ex}
+  <div class="foot"><button id="prev" ${T.i===0?"disabled":""}>› السابق</button>
+  ${T.i===n-1&&!T.review?`<button class="btn coral" id="fin">تسليم</button>`:`<button class="btn" id="next" ${T.i===n-1?"disabled":""}>التالي ‹</button>`}</div>`;
+  if(q.skill==="listening"){if(AID!==u.id&&AUD.paused)loadAudio(u.id);drawPlayer()}
+}
+function check(id){if(T.checked[id]||!answered(id))return;T.checked[id]=1;record(id,isRight(id),yourText(id))}
+function go(k){const pu=Q[T.items[T.i]].unit;T.i=k;if(Q[T.items[k]].unit!==pu&&!(isMock()&&!AUD.paused))stopAudio();renderTest();window.scrollTo({top:0,behavior:"smooth"})}
+function finish(){
+  if(T.done)return;T.done=true;clearInterval(clock);stopAudio();
+  T.items.forEach(id=>{if(!T.checked[id]){T.checked[id]=1;record(id,isRight(id),yourText(id))}});
+  const r=score();HIST.unshift({d:new Date().toLocaleDateString("ar-SA-u-ca-gregory"),t:T.title,c:r.c,n:r.n,b:r.b});HIST=HIST.slice(0,30);store.set("bu_hist",HIST);
+  renderTest();window.scrollTo(0,0);
+}
+function score(){const c=T.items.filter(isRight).length,n=T.items.length;return{c,n,b:bandOf(Math.round(c/n*40))}}
+function cls(p){return p>=.75?"":p>=.5?"mid":"low"}
+function renderResult(){
+  const r=score();
+  const byT={};T.items.forEach(id=>{const t=Q[id].type;byT[t]=byT[t]||{c:0,n:0};byT[t].n++;if(isRight(id))byT[t].c++});
+  const sk=["listening","reading"].map(s=>{const xs=T.items.filter(x=>Q[x].skill===s);return xs.length?{s,c:xs.filter(isRight).length,n:xs.length}:null}).filter(Boolean);
+  const worst=Object.entries(byT).map(([t,s])=>({t,...s,p:s.c/s.n})).sort((a,b)=>a.p-b.p);
+  const w0=worst[0];
+  const msg=r.b>=7?"ممتاز! مستواك قريب من المطلوب لأغلب الجامعات.":r.b>=6?"مستوى جيد. ركّز على نوع السؤال الأضعف تحت لتصل إلى 7.":"بداية جيدة. راجع شرح كل خطأ ثم تدرّب على نقاط ضعفك.";
+  $("testBox").innerHTML=`<div class="res"><div class="bigband"><div>${r.b}<small>Band تقديري</small></div></div>
+  <div><h2>أجبت ${r.c} من ${r.n} بشكل صحيح</h2><p class="lead">${msg}</p>
+  <div class="rows">${sk.map(p=>`<div class="r"><b>${p.s==="reading"?"القراءة":"الاستماع"}: Band ${bandOf(Math.round(p.c/p.n*40))}</b><span><i class="${cls(p.c/p.n)}" style="width:${p.c/p.n*100}%"></i></span><b>${p.c}/${p.n}</b></div>`).join('')}</div></div></div>
+  <h3 style="margin-top:26px">دقتك حسب نوع السؤال</h3>
+  <div class="rows">${worst.map(w=>`<div class="r"><b class="en" style="text-align:right">${TYPES[w.t].n}</b><span><i class="${cls(w.p)}" style="width:${w.p*100}%"></i></span><b>${w.c}/${w.n}</b></div>`).join('')}</div>
+  ${w0&&w0.p<1?`<div class="explain" style="margin-top:18px"><div class="v no">أضعف نقطة في هذا الاختبار: ${TYPES[w0.t].n}</div>${TYPES[w0.t].why}<ol style="margin:8px 0 0">${TYPES[w0.t].steps.map(s=>`<li>${s}</li>`).join('')}</ol></div>`:""}
+  <div class="foot" style="flex-wrap:wrap;justify-content:flex-start"><button class="btn" id="rev">راجع كل الأخطاء مع الشرح</button><button class="btn coral" data-run="weak|practice">تدرّب على نقاط ضعفي</button><button data-run="random|mock">اختبار جديد</button></div>`;
+}
+
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-run]");if(s){e.preventDefault();startRun(s.dataset.run);return}
+  if(!T)return;const t=e.target.closest("button");if(!t||!$("testBox").contains(t))return;
+  const id=T.items[T.i];
+  if(t.dataset.o!=null){T.ans[id]=+t.dataset.o;if(T.mode==="practice")check(id);renderTest()}
+  else if(t.dataset.g!=null)go(+t.dataset.g);
+  else if(t.id==="next")go(T.i+1);
+  else if(t.id==="prev")go(T.i-1);
+  else if(t.id==="chk"){if(answered(id)){check(id);renderTest()}}
+  else if(t.id==="spd"){loadAudio(t.closest(".player").dataset.id);AUD.playbackRate=AUD.playbackRate===1?.85:1}
+  else if(t.closest(".player"))toggleAudio(t.closest(".player").dataset.id);
+  else if(t.id==="fin"||t.id==="fin2"){const un=T.items.filter(x=>!answered(x)).length;showModal(un?`لديك ${un} أسئلة بدون إجابة وستُحسب خطأ. هل تريد التسليم؟`:"هل تريد تسليم الاختبار الآن؟",[["رجوع"],["تسليم",finish]])}
+  else if(t.id==="rev"){T.review=true;T.i=Math.max(0,T.items.findIndex(x=>!isRight(x)));renderTest()}
+  else if(t.id==="backRes"){T.review=false;renderTest()}
+});
+document.addEventListener("input",e=>{if(e.target.id==="seek"){const id=e.target.closest(".player").dataset.id;loadAudio(id);AUD.currentTime=+e.target.value;return}if(e.target.id==="gapIn"&&T){const id=T.items[T.i];T.ans[id]=e.target.value;
+  const u=$("unc");if(u)u.textContent="أسئلة بدون إجابة: "+T.items.filter(x=>!answered(x)).length;
+  const g=document.querySelector(`[data-g="${T.i}"]`);if(g&&T.mode==="mock")g.classList.toggle("a",answered(id))}});
+document.addEventListener("keydown",e=>{if(e.target.id==="gapIn"&&e.key==="Enter"&&T){const id=T.items[T.i];if(T.mode==="practice"&&answered(id)){check(id);renderTest()}else if(T.i<T.items.length-1)go(T.i+1)}});
+
+/* ================= weakness page ================= */
+function renderWeak(){
+  const ws=weakTypes();const total=Object.values(ST).reduce((a,s)=>a+s.n,0);
+  if(!total&&!Object.keys(WERR).length){$("weakBody").innerHTML=`<div class="empty"><h3>لا توجد بيانات بعد</h3><p>حل اختباراً واحداً (تدريب أو محاكاة) ليظهر لك تحليل دقيق لأنواع الأسئلة التي تخسر فيها درجاتك.</p><a class="btn" href="#library" style="display:inline-flex;align-items:center;padding:0 18px;border-radius:10px;text-decoration:none">ابدأ اختباراً</a></div>`;return}
+  const all=Object.entries(ST).map(([t,s])=>({t,...s,p:s.c/s.n})).sort((a,b)=>a.p-b.p);
+  const weak=ws.filter(w=>w.p<.85).slice(0,3);
+  const werr=Object.entries(WERR).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  $("weakBody").innerHTML=`
+  <div class="rows" style="max-width:760px">${all.map(w=>`<div class="r"><b class="en" style="text-align:right">${TYPES[w.t].n}</b><span><i class="${cls(w.p)}" style="width:${w.p*100}%"></i></span><b>${Math.round(w.p*100)}%</b></div>`).join('')}</div>
+  <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">${weak.length?`<button class="btn coral" data-run="weak|practice">تدرّب الآن على أضعف نوعين</button>`:""}<button id="resetStats">مسح البيانات والبدء من جديد</button></div>
+  <div class="wk">
+    <div><h3>كيف تعالج نقاط ضعفك</h3>${weak.length?weak.map(w=>`<div class="tcard"><h3><span class="en" style="text-align:right">${TYPES[w.t].n}</span><b>${Math.round(w.p*100)}%</b></h3><div>${TYPES[w.t].why}</div><ol>${TYPES[w.t].steps.map(s=>`<li>${s}</li>`).join('')}</ol></div>`).join(''):`<p class="lead">دقتك 85% أو أكثر في كل الأنواع التي جربتها. جرّب محاكاة كاملة لتتأكد.</p>`}
+    ${werr.length?`<h3 style="margin-top:20px">أخطاؤك المتكررة في الكتابة</h3><div class="iss">${werr.map(([k,c])=>`<div><b>${c}×</b> ${esc(k)}</div>`).join('')}</div>`:""}</div>
+    <div><h3>آخر أخطائك وتصحيحها</h3>${WRONG.length?WRONG.slice(0,12).map(w=>{const q=Q[w.id];if(!q)return"";return `<div class="mist"><div class="instr">${TYPES[q.type].n} · <span class="en">${esc(UNIT[q.unit].title)}</span></div><div class="q">${esc(q.q)}</div><div class="a"><span>إجابتك: <span class="en">${esc(w.your)}</span></span><span>الصحيح: <span class="en">${esc(q.t==="gap"?q.acc[0]:q.o[q.a])}</span></span></div><p>${q.e}</p></div>`}).join(''):`<p class="lead">لا توجد أخطاء مسجلة. ممتاز!</p>`}</div>
+  </div>`;
+  $("resetStats").onclick=()=>showModal("سيتم مسح كل إحصائياتك وأخطائك المحفوظة. متأكد؟",[["إلغاء"],["مسح",()=>{ST={};WRONG=[];WERR={};HIST=[];["bu_stats","bu_wrong","bu_werr","bu_hist"].forEach(k=>store.set(k,k==="bu_stats"||k==="bu_werr"?{}:[]));renderWeak()}]]);
+}
+
+/* ================= writing ================= */
+const W=[
+{n:"Task 1 · Bar chart",task:1,min:20,goal:150,fig:"bars",p:"The chart below shows the percentage of people using three types of transport to travel to work in one city in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+plan:["مقدمة: أعد صياغة وصف الرسم بكلماتك (لا تنسخه)","Overview: أهم اتجاهين — السيارة انخفضت والدراجة تضاعفت أكثر من مرتين","فقرة تفاصيل 1: السيارة والحافلة بالأرقام","فقرة تفاصيل 2: الدراجة والمقارنة بين السنتين"],intro:"The bar chart compares how commuters in one city travelled to work in 2005 and 2025. Overall, car use fell considerably, while cycling became far more popular."},
+{n:"Task 1 · Table",task:1,min:20,goal:150,fig:"table",p:"The table below shows the number of visitors (in thousands) to three museums in one city in 2010, 2015 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+plan:["مقدمة: أعد الصياغة","Overview: متحف العلوم ارتفع باستمرار، ومتحف التاريخ انخفض، والفن ثابت تقريباً","تفاصيل: أرقام البداية والنهاية لكل متحف","لا تذكر كل رقم، اختر الأهم وقارن"],intro:"The table illustrates visitor numbers at three city museums over a ten-year period. Overall, the science museum grew steadily in popularity, whereas the history museum lost visitors."},
+{n:"Task 1 · Process",task:1,min:20,goal:150,fig:"process",p:"The diagram below shows how rainwater is collected and treated for use in homes. Summarise the information by selecting and reporting the main features.",
+plan:["مقدمة: أعد الصياغة","Overview: عدد المراحل، وأين تبدأ وأين تنتهي","فقرة 1: المراحل الأولى بصيغة المبني للمجهول (is collected, is filtered)","فقرة 2: المراحل الأخيرة مع أدوات التسلسل (First, Next, Finally)"],intro:"The diagram illustrates the process by which rainwater is collected, cleaned and supplied to homes. Overall, there are six stages, beginning with collection from rooftops and ending with household use."},
+{n:"Task 2 · Opinion",task:2,min:40,goal:250,p:"Some people think governments should make public transport free in large cities. To what extent do you agree or disagree?",
+plan:["مقدمة: أعد الصياغة + درجة موافقتك بوضوح","فقرة 1: سبب رئيسي مع مثال","فقرة 2: سبب ثانٍ، أو اعتراض والرد عليه","خاتمة: أعد رأيك بكلمات مختلفة"],intro:"Traffic and pollution are growing problems in many cities. I largely agree that free public transport would help, although it would need to be funded carefully."},
+{n:"Task 2 · Discuss both views",task:2,min:40,goal:250,p:"Some people believe that university students should study whatever they like, while others think they should only study subjects that will be useful in the future, such as science and technology. Discuss both views and give your own opinion.",
+plan:["مقدمة: الرأيان + رأيك","فقرة 1: الرأي الأول وأسبابه","فقرة 2: الرأي الثاني وأسبابه","خاتمة: رأيك. لا تنسَ رأيك، فغيابه يخفض Task Response"],intro:"It is often argued that higher education should focus on practical subjects. While I understand this view, I believe students should be free to choose their field, because motivation strongly affects success."},
+{n:"Task 2 · Advantages / disadvantages",task:2,min:40,goal:250,p:"In many countries, people now spend more time on their phones than talking face to face. Do the advantages of this development outweigh the disadvantages?",
+plan:["مقدمة: الظاهرة + حكمك (المزايا أكثر أم العيوب)","فقرة 1: المزايا","فقرة 2: العيوب","خاتمة: الحكم النهائي بوضوح"],intro:"Smartphones have changed the way people communicate. Although they help us stay connected with distant friends, I would argue that the loss of face-to-face contact is a more serious problem."},
+{n:"Task 2 · Problem / solution",task:2,min:40,goal:250,p:"In many cities, the number of people living alone is increasing. What problems can this cause, and what solutions can you suggest?",
+plan:["مقدمة: أعد الصياغة واذكر أنك ستناقش المشاكل والحلول","فقرة 1: مشكلتان مع شرح","فقرة 2: حل لكل مشكلة","خاتمة"],intro:"A growing proportion of city residents now live on their own. This trend can lead to loneliness and pressure on housing, but both issues can be reduced with the right policies."},
+{n:"Task 2 · Two-part question",task:2,min:40,goal:250,p:"Many young people today want to start their own business rather than work for a company. Why is this? Is it a positive or negative development?",
+plan:["مقدمة: أجب على السؤالين باختصار","فقرة 1: الأسباب","فقرة 2: إيجابي أم سلبي ولماذا","خاتمة"],intro:"Entrepreneurship has become an attractive career path for many young adults. This is largely due to technology and a desire for independence, and I believe it is mainly a positive development."}
+];
+const FIG={
+bars:()=>`<div class="leg"><span style="--c:#00463c">2005</span><span style="--c:#ff6f59">2025</span></div>${[["Car",62,38],["Bus",25,30],["Bicycle",13,32]].map(([l,a,b])=>`<div class="r"><b>${l}</b><div class="b"><i style="width:${a}%;background:#00463c"></i><i style="width:${b}%;background:#ff6f59"></i><small>${a}% → ${b}%</small></div></div>`).join('')}`,
+table:()=>`<table><tr><th>Museum</th><th>2010</th><th>2015</th><th>2020</th></tr><tr><td>Science</td><td>120</td><td>165</td><td>210</td></tr><tr><td>History</td><td>180</td><td>150</td><td>110</td></tr><tr><td>Art</td><td>95</td><td>100</td><td>98</td></tr></table>`,
+process:()=>`<div class="steps">${["Rain falls on roof","Collected in gutters","Stored in tank","Filtered","Treated with chemicals","Used in homes"].map((s,i)=>`<span>${i+1}. ${s}</span>${i<5?"→":""}`).join('')}</div>`};
+const PH=["In addition,","However,","As a result,","For example,","On the other hand,","It could be argued that","This is because","In conclusion,","Overall,","whereas"];
+/* rules: [regex, category, arabic explanation, fix] */
+const RULES=[
+[/\binformations\b/gi,"Uncountable nouns","information لا تُجمع في الإنجليزية.","information"],
+[/\badvices\b/gi,"Uncountable nouns","advice لا تُجمع.","advice / pieces of advice"],
+[/\b(equipments|furnitures|knowledges|evidences|homeworks|luggages)\b/gi,"Uncountable nouns","هذه الكلمات لا تُجمع.","احذف s"],
+[/\bpeoples\b/gi,"Plurals","people جمع بذاته. peoples تعني الشعوب فقط.","people"],
+[/\bchildrens\b/gi,"Plurals","children جمع بذاته.","children"],
+[/\bpeople is\b/gi,"Subject-verb agreement","people جمع، فالفعل are.","people are"],
+[/\b(he|she|it) don'?t\b/gi,"Subject-verb agreement","مع he/she/it نستخدم doesn't.","doesn't"],
+[/\b(is|are) (depend|consist|belong)\b/gi,"Verb forms","هذه أفعال لا تأتي بعد is/are.","depends / consists"],
+[/\bdiscuss about\b/gi,"Prepositions","discuss لا يحتاج about.","discuss"],
+[/\bdespite of\b/gi,"Prepositions","despite بدون of، أو in spite of.","despite"],
+[/\bmore (better|easier|cheaper|bigger|faster|worse)\b/gi,"Comparatives","لا تجمع more مع صيغة er.","better / easier …"],
+[/\b(make|do) a research\b/gi,"Collocations","research غير معدودة.","do research"],
+[/\bcan able to\b/gi,"Verb forms","إما can أو are able to.","can / are able to"],
+[/\baccording to me\b/gi,"Register","تعبير غير طبيعي.","In my opinion,"],
+[/\bin nowadays\b/gi,"Prepositions","nowadays لا يسبقها in.","nowadays"],
+[/\bfor example like\b/gi,"Redundancy","تكرار للمعنى.","for example / such as"],
+[/\bthe most of\b/gi,"Articles","لا نستخدم the هنا.","most of"],
+[/\b(every|each) people\b/gi,"Agreement","every/each مع المفرد.","everyone / each person"],
+[/\bone of the (main |major |biggest |most important )?(reason|problem|way|advantage|disadvantage|factor|cause|benefit|solution)\b(?!s)/gi,"Plurals","بعد one of the يأتي الاسم جمعاً.","one of the reasons / problems"],
+[/\bsuggest (him|her|them|me|us|you)? ?to\b/gi,"Verb patterns","suggest لا يأتي بعده to + فعل.","suggest that they … / suggest doing"],
+[/\b(gonna|wanna|kids|stuff|ok|okay|guys)\b/gi,"Register","كلمة عامية لا تناسب الكتابة الأكاديمية.","children / things / acceptable"],
+[/\b\w+n't\b|\b\w+'(re|ve|ll|m)\b/gi,"Register","الاختصارات غير مناسبة في IELTS Writing.","do not / they are …"],
+[/\b(a lot of|lots of)\b/gi,"Vocabulary range","مقبولة لكنها عامية قليلاً، ونوّع بدلها.","a large number of / a great deal of"],
+[/\bvery (good|bad|big|important)\b/gi,"Vocabulary range","very + صفة بسيطة تظهر مفردات محدودة.","excellent / harmful / significant / crucial"],
+[/(^|[.!?]\s+)(And|But|So) /g,"Linking","بداية الجملة بـ And/But/So غير رسمية.","Moreover, / However, / Therefore,"],
+[/\bHowever [a-z]/g,"Punctuation","ضع فاصلة بعد However في بداية الجملة.","However, …"],
+[/\bthe (society|nature|life) (is|has|was)\b/gi,"Articles","عند الحديث بشكل عام لا نستخدم the مع society/nature/life.","society is / life is"],
+[/\bthings?\b/gi,"Vocabulary range","thing كلمة غامضة، حدد ما تقصده.","factors / aspects / items"]
+];
+let wi=0,wLeft=0,wClock=null,wRun=false;const wDrafts=store.get("bu_w",{});
+function renderW(){
+  const w=W[wi];
+  $("wTabs").innerHTML=W.map((x,i)=>`<button class="${i===wi?"on":""}" data-w="${i}">${x.n}</button>`).join('');
+  $("wPrompt").innerHTML=`<div class="instr" style="color:#cfe5dc">الوقت ${w.min} دقيقة · ${w.goal} كلمة على الأقل</div><div class="en">${w.p}</div>${w.fig?`<div class="fig">${FIG[w.fig]()}</div>`:""}`;
+  $("wText").value=wDrafts[wi]||"";$("wReport").innerHTML="";
+  $("wSide").innerHTML=`<b>خطة الإجابة</b><ul>${w.plan.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <b>عبارات ربط مفيدة</b><div class="phr" style="margin:8px 0 14px">${PH.map(p=>`<span>${p}</span>`).join('')}</div>
+  <b>كيف يقيّمك الممتحِن</b><ul><li>${w.task===1?"Task Achievement: هل يوجد Overview وأرقام دقيقة؟":"Task Response: هل أجبت كل أجزاء السؤال ورأيك واضح؟"}</li><li>Coherence & Cohesion: الفقرات وأدوات الربط</li><li>Lexical Resource: تنوع المفردات ودقتها</li><li>Grammatical Range & Accuracy: تنوع الجمل وقلة الأخطاء</li></ul>
+  <details><summary>مثال لمقدمة قوية</summary><p class="en">${w.intro}</p></details>`;
+  wLeft=w.min*60;wRun=false;clearInterval(wClock);$("wTimer").textContent=fmt(wLeft);$("wTimer").classList.remove("low");$("wGo").textContent="ابدأ المؤقت";count();
+}
+function count(){const n=($("wText").value.trim().match(/\S+/g)||[]).length,g=W[wi].goal;$("wCount").textContent=n+" / "+g+" words";$("wCount").classList.toggle("ok",n>=g);return n}
+function checkEssay(){
+  const txt=$("wText").value,w=W[wi],n=count();
+  if(n<20){showModal("اكتب 20 كلمة على الأقل ليتمكن المصحّح من فحص مقالك.",[["حسناً"]]);return}
+  const hits=[];
+  RULES.forEach(([re,cat,why,fix])=>{re.lastIndex=0;let m;while((m=re.exec(txt))){let s=m.index,e=s+m[0].length;if(m[1]!==undefined&&/^\s*$|[.!?]/.test(m[1])&&/(And|But|So)/.test(m[0])){s+=m[1].length}hits.push({s,e,cat,why,fix,txt:txt.slice(s,e)});if(!re.global)break}});
+  hits.sort((a,b)=>a.s-b.s);const clean=[];let end=-1;hits.forEach(h=>{if(h.s>=end){clean.push(h);end=h.e}});
+  const struct=[];const paras=txt.split(/\n\s*\n|\n/).filter(p=>p.trim().length>20).length;
+  if(n<w.goal)struct.push(["Length",`كتبت ${n} كلمة. الحد الأدنى ${w.goal}، والأقل منه يخفض درجة Task ${w.task===1?"Achievement":"Response"}.`]);
+  if(paras<(w.task===1?3:4))struct.push(["Paragraphing",`عدد الفقرات ${paras}. المقال الجيد ${w.task===1?"3–4":"4–5"} فقرات، وافصل بينها بسطر فارغ.`]);
+  if(w.task===1&&!/\boverall\b|\bin general\b/i.test(txt))struct.push(["Overview","لا يوجد Overview. ابدأ فقرة بـ Overall وصف أهم اتجاه. غياب الـ Overview يمنعك غالباً من تجاوز Band 5 في Task Achievement."]);
+  if(w.task===1&&/\b(I think|in my opinion|I believe)\b/i.test(txt))struct.push(["Opinion in Task 1","لا تكتب رأيك في Task 1. صف البيانات فقط."]);
+  if(w.task===2&&!/\b(in conclusion|to conclude|to sum up|in summary)\b/i.test(txt))struct.push(["Conclusion","لا توجد خاتمة واضحة. ابدأ آخر فقرة بـ In conclusion وأعد رأيك."]);
+  if(w.task===2&&!/\b(I believe|I think|in my (view|opinion)|I (agree|disagree)|I would argue)\b/i.test(txt))struct.push(["Position","رأيك غير واضح. اذكره في المقدمة والخاتمة."]);
+  const sents=txt.split(/[.!?]+/).filter(s=>s.trim());const longS=sents.filter(s=>words(s.trim())>40).length;
+  if(longS)struct.push(["Sentence length",`عندك ${longS} جملة أطول من 40 كلمة. قسّمها لتكون أوضح.`]);
+  const stop=new Set("about above after again against because before being below between could during every their there these those through under until where which while would should people other".split(" "));
+  const freq={};(txt.toLowerCase().match(/[a-z]{5,}/g)||[]).forEach(x=>{if(!stop.has(x))freq[x]=(freq[x]||0)+1});
+  const rep=Object.entries(freq).filter(([,c])=>c>=5).sort((a,b)=>b[1]-a[1]).slice(0,4);
+  if(rep.length)struct.push(["Repetition","كلمات مكررة كثيراً: "+rep.map(([k,c])=>`<span class="en">${esc(k)} (${c})</span>`).join("، ")+". استخدم مرادفات أو ضمائر."]);
+  const links=(txt.match(/\b(however|moreover|furthermore|in addition|therefore|as a result|for example|for instance|on the other hand|whereas|although|consequently|overall|in conclusion)\b/gi)||[]).length;
+  if(links<3)struct.push(["Linking","استخدمت أدوات ربط قليلة. أضف However, Moreover, As a result."]);
+  /* record */
+  [...clean.map(h=>h.cat),...struct.map(s=>s[0])].forEach(c=>WERR[c]=(WERR[c]||0)+1);store.set("bu_werr",WERR);
+  let html="",pos=0;clean.forEach((h,i)=>{html+=esc(txt.slice(pos,h.s))+`<mark>${esc(h.txt)}<sup>${i+1}</sup></mark>`;pos=h.e});html+=esc(txt.slice(pos));
+  $("wReport").innerHTML=`<h3>تقرير المصحّح</h3>
+  <p class="lead">${clean.length} ملاحظة في الصياغة و${struct.length} في البنية. هذا فحص آلي للأخطاء الشائعة، ولا يقيّم الأفكار ولا يعطي Band رسمي.</p>
+  ${struct.length?`<div class="iss">${struct.map(([k,m])=>`<div><b>${k}</b> — ${m}</div>`).join('')}</div>`:`<div class="iss"><div>البنية جيدة: الطول والفقرات وأدوات الربط ✓</div></div>`}
+  ${clean.length?`<h3 style="margin-top:18px">الأخطاء داخل النص</h3><div class="marked">${html}</div><div class="iss">${clean.map((h,i)=>`<div><b>${i+1}. <span class="en">${esc(h.txt)}</span></b> — ${h.why}<span class="fix">→ ${esc(h.fix)}</span></div>`).join('')}</div>`:""}
+  <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button id="copyFull">انسخ المقال مع طلب تصحيح كامل</button><span class="instr" id="copyMsg"></span></div>
+  <p class="instr">للتصحيح الكامل بالـ Band والمعايير الأربعة: انسخ ثم الصقه في محادثة مع Claude.</p>`;
+  $("copyFull").onclick=async()=>{const t=`Please mark this IELTS Academic Writing Task ${w.task} answer like an examiner. Give a band for each of the four criteria, list every grammar and vocabulary mistake with a correction, explain in Arabic, and rewrite my weakest paragraph at Band 7+.\n\nQuestion:\n${w.p}\n\nMy answer:\n${txt}`;try{await navigator.clipboard.writeText(t);$("copyMsg").textContent="تم النسخ ✓"}catch(e){$("copyMsg").textContent="تعذّر النسخ، حدد النص وانسخه يدوياً."}};
+  $("wReport").scrollIntoView({behavior:"smooth"});
+}
+$("wTabs").onclick=e=>{const b=e.target.closest("[data-w]");if(b){wi=+b.dataset.w;renderW()}};
+$("wText").oninput=()=>{count();wDrafts[wi]=$("wText").value;store.set("bu_w",wDrafts)};
+$("wCheck").onclick=checkEssay;
+$("wGo").onclick=()=>{wRun=!wRun;$("wGo").textContent=wRun?"إيقاف مؤقت":"متابعة";clearInterval(wClock);if(wRun)wClock=setInterval(()=>{wLeft--;$("wTimer").textContent=fmt(wLeft);$("wTimer").classList.toggle("low",wLeft<300);if(wLeft<=0){clearInterval(wClock);wRun=false;$("wGo").textContent="انتهى الوقت";checkEssay()}},1000)};
+
+/* ================= speaking ================= */
+const P1=[
+{t:"Work or studies",q:["Do you work or are you a student?","What do you enjoy most about your work or studies?","Is there anything you would like to change about it?","Do you plan to continue in the same field in the future?"]},
+{t:"Hometown",q:["Where is your hometown?","What do you like most about it?","Has it changed much since you were a child?","Would you recommend it to tourists? Why?"]},
+{t:"Free time",q:["What do you usually do in your free time?","Do you prefer spending free time alone or with others?","Did you have the same hobbies as a child?","Is there a new hobby you would like to try?"]},
+{t:"Food",q:["What kind of food do you like?","Do you often cook at home?","Is there any food you disliked as a child but like now?","Do people in your country eat out often?"]},
+{t:"Technology",q:["How often do you use your phone each day?","What apps do you use most?","Do you think you spend too much time online?","What technology could you not live without?"]}];
+const CUES=[
+{t:"Describe a place you visited that you would like to go back to.",b:["where it is","when you went there","what you did there","and explain why you would like to return"],p3:["Why do people enjoy travelling to new places?","How has tourism changed your country?","Is it better to travel alone or in a group?"]},
+{t:"Describe a skill you learned that you are proud of.",b:["what the skill is","how you learned it","how long it took","and explain why you are proud of it"],p3:["Should schools teach more practical skills?","Is it easier for children or adults to learn new skills?","How has the internet changed the way people learn?"]},
+{t:"Describe a person who has influenced you.",b:["who this person is","how you know them","what they did","and explain how they influenced you"],p3:["Who are the role models for young people today?","Do famous people have a responsibility to behave well?","How do parents influence their children's choices?"]},
+{t:"Describe a book or film that made you think.",b:["what it was","when you read or watched it","what it was about","and explain why it made you think"],p3:["Do people read less than they used to?","Should films be used in education?","Why are some stories popular all over the world?"]},
+{t:"Describe a time you helped someone.",b:["who you helped","what the situation was","how you helped","and explain how you felt about it"],p3:["Why do some people volunteer?","Should helping others be taught at school?","Are people less helpful in big cities?"]},
+{t:"Describe a goal you hope to achieve in the future.",b:["what the goal is","why you chose it","what you need to do","and explain how you will feel if you achieve it"],p3:["Is it important to set goals when you are young?","Why do some people give up on their goals?","Do young people today have different goals from their parents?"]},
+{t:"Describe a piece of technology you find useful.",b:["what it is","when you got it","how you use it","and explain why it is useful to you"],p3:["Has technology made people's lives easier or more stressful?","Should children be allowed to use smartphones?","What technology will be important in the future?"]},
+{t:"Describe a celebration you enjoyed.",b:["what was celebrated","where it took place","who was there","and explain why you enjoyed it"],p3:["Why are celebrations important in a culture?","Are traditional celebrations changing?","Do people spend too much money on celebrations?"]}];
+const SELF=["تكلمت دقيقتين كاملتين في الجزء الثاني بدون توقف طويل","غطّيت كل النقاط في البطاقة","أعطيت أسباباً وأمثلة، ولم أكتفِ بإجابات قصيرة","استخدمت الماضي بشكل صحيح عند الحديث عن تجربة","استخدمت كلمات أقل شيوعاً (fascinating بدل very nice)","لم أكرر نفس أداة الربط (and, so) كثيراً","نطقت الكلمات بوضوح، وصحّحت نفسي بشكل طبيعي عند الخطأ"];
+const SPK=["حذف فعل be: (He very kind) والصحيح He is very kind.","نسيان s مع he/she/it: (She work) والصحيح She works.","نطق p مثل b: (bark) بدل park. تدرّب على الفرق.","الإجابة بكلمة واحدة في الجزء الأول. أضف سبباً ومثالاً.","حفظ إجابات جاهزة. الممتحِن يلاحظ ذلك ويخفض الطلاقة.","استخدام (I am agree) والصحيح I agree."];
+let p1i=0,ci=0,sLeft=60,sClock=null,sPhase="idle";
+function renderP1(){const t=P1[p1i];$("p1Topic").textContent="الموضوع: "+t.t;$("p1").innerHTML=t.q.map(q=>`<div>${q}</div>`).join('')}
+function renderS(){const c=CUES[ci];$("cue").innerHTML=`<div class="en"><b>${c.t}</b><div style="margin-top:8px">You should say:</div><ul>${c.b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;$("p3").innerHTML=c.p3.map(q=>`<div>${q}</div>`).join('');resetS()}
+function resetS(){clearInterval(sClock);sPhase="idle";sLeft=60;$("sClock").textContent=fmt(sLeft);$("sPrep").textContent="ابدأ التحضير";$("sState").textContent='دقيقة تحضير: دوّن كلمات مفتاحية فقط، ثم تكلّم دقيقتين.'}
+$("sPrep").onclick=()=>{
+  if(sPhase!=="idle"){resetS();return}
+  sPhase="prep";$("sPrep").textContent="إعادة";$("sState").textContent="وقت التحضير: اكتب 3–4 كلمات لكل نقطة.";
+  sClock=setInterval(()=>{sLeft--;$("sClock").textContent=fmt(sLeft);
+    if(sLeft<=0&&sPhase==="prep"){sPhase="talk";sLeft=120;$("sState").textContent="تكلّم الآن، واستمر حتى ينتهي الوقت.";$("sClock").textContent=fmt(sLeft)}
+    else if(sLeft<=0&&sPhase==="talk"){clearInterval(sClock);sPhase="done";$("sState").textContent="انتهى الوقت. انتقل لأسئلة الجزء الثالث، ثم قيّم تسجيلك."}},1000)};
+$("sNew").onclick=()=>{ci=(ci+1+Math.floor(Math.random()*(CUES.length-1)))%CUES.length;renderS()};
+$("p1New").onclick=()=>{p1i=(p1i+1)%P1.length;renderP1()};
+$("selfChk").innerHTML=SELF.map((s,i)=>`<label><input type="checkbox" id="self${i}">${s}</label>`).join('');
+$("selfChk").onchange=()=>{const c=$("selfChk").querySelectorAll("input:checked").length;$("selfOut").textContent=c>=6?"أداء قوي. حافظ على هذا المستوى مع مواضيع مختلفة.":c>=4?"جيد. ركّز على النقاط غير المحددة في التسجيل القادم.":"ابدأ بالطلاقة: تكلّم دقيقتين كاملتين حتى لو أخطأت."};
+$("spkErr").innerHTML=SPK.map(s=>`<li>${s}</li>`).join('');
+
+/* ================= vocab ================= */
+const V=[["significant","adj","مهم / كبير","There was a significant rise in prices."],["decline","verb","ينخفض / يتراجع","Car use declined over the period."],["sustainable","adj","مستدام","Cities need sustainable transport."],["consequence","noun","نتيجة / عاقبة","The change had serious consequences."],["evidence","noun","دليل","There is little evidence for this claim."],["approach","noun","طريقة / نهج","We need a new approach to education."],["impact","noun","تأثير","Technology has a huge impact on society."],["fluctuate","verb","يتذبذب","Sales fluctuated throughout the year."],["demand","noun","طلب","Demand for housing is growing."],["essential","adj","ضروري","Water is essential for life."],["contribute","verb","يساهم","Many factors contribute to stress."],["moreover","linker","علاوة على ذلك","Moreover, it saves time."],["whereas","linker","بينما","Cars fell, whereas bikes rose."],["accurate","adj","دقيق","The data is not accurate."],["alternative","noun","بديل","Cycling is a cheap alternative."],["crucial","adj","حاسم","Sleep is crucial for memory."],["enhance","verb","يحسّن / يعزز","Reading enhances vocabulary."],["obstacle","noun","عقبة","Cost is the main obstacle."],["phenomenon","noun","ظاهرة","Remote work is a new phenomenon."],["reliable","adj","موثوق","Trains are more reliable than buses."],["tendency","noun","ميل / نزعة","There is a tendency to overspend."],["urban","adj","حضري","Urban areas are crowded."],["widespread","adj","واسع الانتشار","The idea became widespread."],["acquire","verb","يكتسب","Children acquire language quickly."],["adequate","adj","كافٍ","Many homes lack adequate heating."],["assess","verb","يقيّم","Teachers assess students regularly."],["beneficial","adj","مفيد","Exercise is beneficial to health."],["consumption","noun","استهلاك","Energy consumption has doubled."],["decline sharply","phrase","ينخفض بحدة","Sales declined sharply in May."],["detrimental","adj","ضار","Stress is detrimental to health."],["diverse","adj","متنوع","The city has a diverse population."],["eliminate","verb","يزيل / يقضي على","We cannot eliminate all risks."],["emerge","verb","يظهر / يبرز","New problems emerged."],["exceed","verb","يتجاوز","Costs exceeded the budget."],["facilitate","verb","يسهّل","Technology facilitates learning."],["fundamental","adj","أساسي","Education is a fundamental right."],["inevitable","adj","حتمي","Change is inevitable."],["insufficient","adj","غير كافٍ","Funding is insufficient."],["mitigate","verb","يخفف","Trees mitigate heat in cities."],["prevalent","adj","سائد / منتشر","Obesity is more prevalent today."],["proportion","noun","نسبة","A large proportion of people agreed."],["remarkable","adj","لافت / مدهش","There was a remarkable increase."],["steadily","adv","بثبات","Prices rose steadily."],["subsequently","adv","لاحقاً","Sales subsequently recovered."],["surpass","verb","يتفوق على","Cycling surpassed bus use."],["undermine","verb","يُضعف","Lies undermine trust."],["vulnerable","adj","معرّض للخطر","Older people are more vulnerable."],["peak","verb/noun","يبلغ الذروة","Visitors peaked in 2015."]];
+let vOrder=V.map((_,i)=>i),vi=0,vFlip=false;const known=new Set(store.get("bu_v",[]));let VQ=null;
+function renderV(){
+  const w=V[vOrder[vi]];
+  $("vCard").innerHTML=vFlip?`<span class="ar">${w[2]}</span><span class="ex">${w[3]}</span>`:`<span class="w">${w[0]}</span><span class="t">${w[1]} · اضغط لرؤية المعنى</span>`;
+  $("vCount").textContent=`البطاقة ${vi+1} من ${V.length} · تعرف ${known.size} كلمة`;
+  $("vList").innerHTML=V.map(x=>`<div class="${known.has(x[0])?"k":""}"><b>${x[0]}</b><span>${x[2]}</span></div>`).join('');
+}
+function newVQ(){const pool=shuffle(V.filter(x=>!known.has(x[0])).length>=4?V.filter(x=>!known.has(x[0])):V);const w=pool[0];const opts=shuffle([w,...shuffle(V.filter(x=>x!==w)).slice(0,3)]);VQ={w,opts,picked:null,score:VQ?VQ.score:0,n:VQ?VQ.n:0};drawVQ()}
+function drawVQ(){const {w,opts,picked}=VQ;$("vQuizBox").innerHTML=`<div class="card"><span class="w">${w[0]}</span><span class="ex">${picked!=null?w[3]:"اختر المعنى الصحيح"}</span></div>
+  ${opts.map((o,i)=>`<button class="opt ${picked!=null?(o===w?"right":i===picked?"wrong":""):""}" data-vq="${i}" ${picked!=null?"disabled":""}>${o[2]}</button>`).join('')}
+  <div class="vrow"><span class="instr">النتيجة: ${VQ.score} / ${VQ.n}</span>${picked!=null?`<button class="btn" id="vqNext">التالي</button>`:""}</div>`}
+$("vQuizBox").onclick=e=>{const b=e.target.closest("[data-vq]");if(b&&VQ.picked==null){VQ.picked=+b.dataset.vq;VQ.n++;if(VQ.opts[VQ.picked]===VQ.w)VQ.score++;drawVQ()}else if(e.target.id==="vqNext")newVQ()};
+$("vtCards").onclick=()=>{$("vtCards").classList.add("on");$("vtQuiz").classList.remove("on");$("vCardsBox").hidden=false;$("vQuizBox").hidden=true};
+$("vtQuiz").onclick=()=>{$("vtQuiz").classList.add("on");$("vtCards").classList.remove("on");$("vCardsBox").hidden=true;$("vQuizBox").hidden=false;if(!VQ)newVQ()};
+$("vCard").onclick=()=>{vFlip=!vFlip;renderV()};
+const nextV=()=>{vi=(vi+1)%V.length;vFlip=false;renderV()};
+$("vKnow").onclick=()=>{known.add(V[vOrder[vi]][0]);store.set("bu_v",[...known]);nextV()};
+$("vAgain").onclick=()=>{known.delete(V[vOrder[vi]][0]);store.set("bu_v",[...known]);nextV()};
+$("vShuffle").onclick=()=>{vOrder=shuffle(vOrder);vi=0;vFlip=false;renderV()};
+
+/* ================= router ================= */
+const views=["home","library","test","weak","writing","speaking","vocab","guide"];
+function route(){
+  const v=views.includes(location.hash.slice(1))?location.hash.slice(1):"home";
+  document.querySelectorAll("[data-view]").forEach(s=>s.hidden=s.dataset.view!==v);
+  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v||(v==="test"&&a.getAttribute("href")==="#library")));
+  if(v!=="test")stopAudio();
+  if(v==="test")renderTest();if(v==="weak")renderWeak();if(v==="library")renderLib();
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);
+renderW();renderS();renderP1();renderV();renderLib();
+
+const hot=window.claude?.hot;
+hot?.snapshot(()=>({T,wi}));
+const boot=d=>{if(d&&d.T){T=d.T;if(T.mode==="mock"&&!T.done)runClock()}if(d&&d.wi!=null){wi=d.wi;renderW()}route()};
+hot?.ready?hot.ready(boot):boot(hot?.data??{});
+}
+</script>
+</body>
+</html>
