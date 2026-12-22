@@ -589,6 +589,8 @@ function toggleAudio(id){
   AUD.play().catch(()=>{if(isMock())delete T.played[id];showModal("تعذّر تشغيل الصوت. تأكد أن الجوال ليس على الوضع الصامت وأن الصوت مرتفع، ثم اضغط تشغيل مرة أخرى.",[["حسناً"]])});
 }
 ["timeupdate","play","pause","ended","loadedmetadata","ratechange"].forEach(ev=>AUD.addEventListener(ev,drawPlayer));
+let lastSave=0;AUD.addEventListener("timeupdate",()=>{if(T&&Date.now()-lastSave>3000){lastSave=Date.now();saveT()}});
+addEventListener("pagehide",()=>{if(T)saveT()});document.addEventListener("visibilitychange",()=>{if(document.hidden&&T)saveT()});
 function drawPlayer(){
   const el=document.querySelector(".player");if(!el)return;
   const id=el.dataset.id,mine=AID===id,d=mine&&isFinite(AUD.duration)?AUD.duration:0,cur=mine?AUD.currentTime:0,playing=mine&&!AUD.paused;
@@ -632,7 +634,7 @@ function newT(title,mode,items){
   const perm={};items.forEach(id=>{const q=Q[id];if(q.o)perm[id]=q.t==="tf"||q.t==="yn"?q.o.map((_,i)=>i):shuffle(q.o.map((_,i)=>i))});
   return{title,mode,items,perm,ans:{},checked:{},i:0,left:Math.round(items.length*90),done:false,review:false,played:{}};
 }
-function runClock(){clearInterval(clock);clock=setInterval(()=>{if(!T||T.done||T.mode!=="mock")return clearInterval(clock);T.left--;const el=$("tClock");if(el){el.textContent=fmt(T.left);el.classList.toggle("low",T.left<180)}if(T.left<=0){T.left=0;finish()}},1000)}
+function runClock(){clearInterval(clock);clock=setInterval(()=>{if(!T||T.done||T.mode!=="mock")return clearInterval(clock);T.left--;if(T.left%5===0)saveT();const el=$("tClock");if(el){el.textContent=fmt(T.left);el.classList.toggle("low",T.left<180)}if(T.left<=0){T.left=0;finish()}},1000)}
 const norm=s=>String(s).trim().toLowerCase().replace(/[£,.]/g,"").replace(/^the\s+/,"").replace(/\s+/g," ");
 function isRight(id){const q=Q[id],a=T.ans[id];if(a==null||a==="")return false;return q.t==="gap"?q.acc.map(norm).includes(norm(a)):a===q.a}
 const answered=id=>T.ans[id]!=null&&T.ans[id]!=="";
@@ -640,8 +642,9 @@ const showFb=id=>T.review||(T.mode==="practice"&&T.checked[id]);
 function yourText(id){const q=Q[id],a=T.ans[id];if(!answered(id))return"بدون إجابة";return q.t==="gap"?a:q.o[a]}
 function rightText(id){const q=Q[id];return q.t==="gap"?q.acc[0]:q.o[q.a]}
 
+function saveT(){store.set("bu_T",T&&!T.done?T:null);store.set("bu_A",AID?{id:AID,t:AUD.currentTime}:null)}
 function renderTest(){
-  const box=$("testBox");
+  const box=$("testBox");if(T)saveT();
   if(!T){box.innerHTML=`<h2>اختر اختباراً من المكتبة</h2><p class="lead">كل اختبار فيه استماع من 4 أجزاء وقراءة من 3 قطع.</p><a class="btn" href="#library" style="display:inline-flex;align-items:center;padding:0 18px;border-radius:10px;text-decoration:none">المكتبة</a>`;return}
   if(T.done&&!T.review)return renderResult();
   const id=T.items[T.i],q=Q[id],u=UNIT[q.unit],n=T.items.length,un=T.items.filter(x=>!answered(x)).length,fb=showFb(id);
@@ -666,7 +669,7 @@ function renderTest(){
   let ex="";
   if(fb){const ok=isRight(id);ex=`<div class="explain"><div class="v ${ok?"ok":"no"}">${ok?"✓ إجابة صحيحة":`✗ إجابتك: <span class="en">${esc(yourText(id))}</span> — الصحيح: <span class="en">${esc(rightText(id))}</span>`}</div>${q.e}${ok?"":`<div class="tip"><b>كيف تتجنب هذا الخطأ في ${TYPES[q.type].n}:</b> ${TYPES[q.type].steps[0]}</div>`}</div>`}
   const gridCls=x=>{if(T.review)return isRight(x)?"a r":"a w";if(T.mode==="practice"&&T.checked[x])return isRight(x)?"a r":"a w";return answered(x)?"a":""};
-  box.innerHTML=`<div class="thead"><b>${esc(T.title)}</b>${T.review?`<button class="btn" id="backRes">العودة للنتيجة</button>`:T.mode==="mock"?`<span class="timer" id="tClock">${fmt(T.left)}</span>`:`<button id="fin2">إنهاء وعرض النتيجة</button>`}</div>
+  box.innerHTML=`<div class="thead"><b>${esc(T.title)}</b>${T.review?`<button class="btn" id="backRes">العودة للنتيجة</button>`:T.mode==="mock"?`<span class="timer" id="tClock">${fmt(T.left)}</span>`:`<button id="fin2">إنهاء وعرض النتيجة</button>`}</div>${T.review?"":`<div class="instr" style="margin-top:6px">تقدّمك محفوظ تلقائياً. <button id="quit" style="min-height:32px;padding:2px 10px;font-size:13px">خروج من الاختبار</button></div>`}
   <div class="grid">${T.items.map((x,k)=>`<button class="${gridCls(x)} ${k===T.i?"cur":""}" data-g="${k}" aria-label="سؤال ${k+1}">${k+1}</button>`).join('')}</div>
   <div class="meta"><span>${T.i+1} / ${n}</span>${T.review?"":`<span id="unc">أسئلة بدون إجابة: ${un}</span>`}</div>
   <div class="bar"><i style="width:${(T.i+1)/n*100}%"></i></div>
@@ -681,7 +684,7 @@ function renderTest(){
 function check(id){if(T.checked[id]||!answered(id))return;T.checked[id]=1;record(id,isRight(id),yourText(id))}
 function go(k){const pu=Q[T.items[T.i]].unit;T.i=k;if(Q[T.items[k]].unit!==pu&&!(isMock()&&!AUD.paused))stopAudio();renderTest();window.scrollTo({top:0,behavior:"smooth"})}
 function finish(){
-  if(T.done)return;T.done=true;clearInterval(clock);stopAudio();
+  if(T.done)return;T.done=true;store.set("bu_T",null);clearInterval(clock);stopAudio();
   T.items.forEach(id=>{if(!T.checked[id]){T.checked[id]=1;record(id,isRight(id),yourText(id))}});
   const r=score();HIST.unshift({d:new Date().toLocaleDateString("ar-SA-u-ca-gregory"),t:T.title,c:r.c,n:r.n,b:r.b});HIST=HIST.slice(0,30);store.set("bu_hist",HIST);
   renderTest();window.scrollTo(0,0);
@@ -718,11 +721,12 @@ document.addEventListener("click",e=>{
   else if(t.id==="fin"||t.id==="fin2"){const un=T.items.filter(x=>!answered(x)).length;showModal(un?`لديك ${un} أسئلة بدون إجابة وستُحسب خطأ. هل تريد التسليم؟`:"هل تريد تسليم الاختبار الآن؟",[["رجوع"],["تسليم",finish]])}
   else if(t.id==="rev"){T.review=true;T.i=Math.max(0,T.items.findIndex(x=>!isRight(x)));renderTest()}
   else if(t.id==="backRes"){T.review=false;renderTest()}
+  else if(t.id==="quit"){showModal("هل تريد الخروج من الاختبار؟ سيُحذف تقدّمك فيه.",[["رجوع"],["خروج",()=>{T=null;store.set("bu_T",null);stopAudio();location.hash="library"}]])}
 });
 document.addEventListener("input",e=>{if(e.target.id==="seek"){const id=e.target.closest(".player").dataset.id;loadAudio(id);AUD.currentTime=+e.target.value;return}if(e.target.id==="gapIn"&&T){const id=T.items[T.i];T.ans[id]=e.target.value;
   const u=$("unc");if(u)u.textContent="أسئلة بدون إجابة: "+T.items.filter(x=>!answered(x)).length;
   const g=document.querySelector(`[data-g="${T.i}"]`);if(g&&T.mode==="mock")g.classList.toggle("a",answered(id))}});
-document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("demo")){startRun(e.target.dataset.run);return}if(e.target.id==="gapIn"&&e.key==="Enter"&&T){const id=T.items[T.i];if(T.mode==="practice"&&answered(id)){check(id);renderTest()}else if(T.i<T.items.length-1)go(T.i+1)}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.classList&&e.target.classList.contains("demo")){startRun(e.target.dataset.run);return}if(e.target.id==="gapIn"&&e.key==="Enter"&&T){e.preventDefault();const id=T.items[T.i];if(T.mode==="practice"&&answered(id)&&!T.checked[id]){check(id);renderTest();const nx=$("next")||$("fin");if(nx)nx.focus()}else if(T.i<T.items.length-1)go(T.i+1)}});
 
 /* ================= weakness page ================= */
 function renderWeak(){
@@ -919,7 +923,7 @@ renderW();renderS();renderP1();renderV();renderLib();
 
 const hot=window.claude?.hot;
 hot?.snapshot(()=>({T,wi}));
-const boot=d=>{if(d&&d.T){T=d.T;if(T.mode==="mock"&&!T.done)runClock()}if(d&&d.wi!=null){wi=d.wi;renderW()}route()};
+const boot=d=>{if(!(d&&d.T)){const s=store.get("bu_T",null);if(s&&s.items&&!s.done){d={...(d||{}),T:s};const a=store.get("bu_A",null);if(a&&a.id){loadAudio(a.id);try{AUD.currentTime=a.t||0}catch(e){}AUD.addEventListener("loadedmetadata",()=>{if(AUD.currentTime<1&&a.t)AUD.currentTime=a.t},{once:true})}if(location.hash==="#test"||location.hash===""||location.hash==="#home"||location.hash==="#library")history.replaceState(null,"","#test")}}if(d&&d.T){T=d.T;if(T.mode==="mock"&&!T.done)runClock()}if(d&&d.wi!=null){wi=d.wi;renderW()}route()};
 hot?.ready?hot.ready(boot):boot(hot?.data??{});
 }
 </script>
